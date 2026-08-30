@@ -1,6 +1,6 @@
 ---
 title: "Lab Meeting Structure Ideas — Friday Session"
-subtitle: "Three-hour hybrid meeting · ~10 participants · diverse backgrounds"
+subtitle: "Three-hour in-person meeting · ~10 participants · one room · diverse backgrounds"
 author: "Lab meeting host"
 date: today
 format:
@@ -13,7 +13,9 @@ format:
 
 ## Context
 
-This document proposes **10 ways to structure a three-hour hybrid lab meeting** for a group of roughly ten people who come from different disciplines, cultures, and levels of familiarity with one another. Each idea includes a suggested timeline, activities that work in person and online, and notes on inclusion and connection-building.
+This document proposes **10 ways to structure a three-hour in-person lab meeting** for a group of roughly ten people in **one shared room**. Everyone stays together for the full session — no breakouts, no rotating tables, no splitting into subgroups.
+
+The group comes from different disciplines, cultures, and levels of familiarity with one another. Each idea includes a suggested timeline, activities that work with the whole room, and notes on inclusion and connection-building.
 
 Your lab already uses two recurring components—**project updates** and **figure or paper review**—so several structures below weave those in. Feel free to mix elements across ideas.
 
@@ -25,121 +27,121 @@ A gentle opening that builds trust before intellectual intensity.
 
 | Block | Duration | Activity |
 |-------|----------|----------|
-| Arrival & hybrid check-in | 20 min | Name + one non-work fact; remote participants on gallery view |
+| Arrival & check-in | 20 min | Go around the room: name + one non-work fact |
 | Project updates (lightning) | 20 min | 2 min each; one question max per person |
-| Coffee / stretch break | 15 min | Same break time for everyone; optional breakout rooms for remote |
+| Coffee / stretch break | 15 min | Everyone back at the same time |
 | Figure or paper review | 25 min | One figure, structured critique (see, think, wonder) |
-| Deep dive presentation | 60 min | Host or guest presents; pause every 15 min for pair-share |
-| Open discussion & next steps | 20 min | Capture action items on shared doc |
+| Deep dive presentation | 60 min | Host or guest presents; pause every 15 min for full-room reflection (1 min silent think, then open floor) |
+| Open discussion & next steps | 20 min | Capture action items on whiteboard or shared doc |
 
-**Why it works:** The slow start reduces anxiety for newcomers; timed pair-shares keep remote voices in the room.
-
----
-
-## 2. World Café Rotation
-
-Small rotating conversations on big themes, then synthesis.
-
-| Block | Duration | Activity |
-|-------|----------|----------|
-| Welcome & café rules | 15 min | Explain rotation; assign table/host roles (physical + virtual tables) |
-| Round 1 | 25 min | Question 1 at each table (e.g. "What problem keeps you up at night?") |
-| Round 2 | 25 min | Rotate; Question 2 builds on Round 1 |
-| Round 3 | 25 min | Rotate; Question 3: "What could this lab do together?" |
-| Gallery walk / share-back | 30 min | Each table reports 3 insights; no slides required |
-| Project updates (async wrap) | 20 min | Pre-submitted one-slide updates reviewed together |
-| Closing | 10 min | One word checkout |
-
-**Hybrid tip:** Assign one in-person person per virtual table as "bridge" — they relay chat comments aloud.
+**Why it works:** The slow start reduces anxiety for newcomers; timed pauses give quieter voices a structured moment to speak up.
 
 ---
 
-## 3. Skill Swap Fair
+## 2. Round-Robin Dialogue Circle
 
-Everyone teaches something small; celebrates diverse expertise.
+Three sequential full-room conversations on big themes — no subgroups, just the same circle answering each question in turn.
 
 | Block | Duration | Activity |
 |-------|----------|----------|
-| Introductions & fair map | 20 min | Each person posts one skill they can teach in 10 minutes |
-| Skill swap sessions | 90 min | Three 30-min rounds; choose 3 of 10 mini-sessions |
-| Figure or paper review | 20 min | Connect a paper to a skill just learned |
+| Welcome & ground rules | 15 min | One mic/speaking norm; explain pass option |
+| Round 1 | 25 min | Go around: "What problem keeps you up at night?" (2 min max each) |
+| Round 2 | 25 min | Same order: "What have you tried so far?" |
+| Round 3 | 25 min | Same order: "What could this lab do together?" |
+| Synthesis on the board | 30 min | Facilitator clusters themes; room adds and edits aloud |
+| Project updates (lightning) | 20 min | One slide each, full room |
+| Closing | 10 min | One word checkout, going around the room |
+
+**Facilitation tip:** Use a talking piece or hand-raise queue so cross-talk doesn't dominate. Keep a visible timer.
+
+---
+
+## 3. Lightning Skill Round
+
+Everyone teaches something small to the full room — celebrates diverse expertise without splitting up.
+
+| Block | Duration | Activity |
+|-------|----------|----------|
+| Introductions & skill lineup | 15 min | Each person names one skill they will demo (5 min each) |
+| Skill round | 50 min | 10 × 5 min demos at the front of the room (or from seat with screen share) |
+| Break | 15 min | |
+| Figure or paper review | 20 min | Connect a paper to a skill just demonstrated |
 | Project updates | 20 min | Focus on skills needed / skills offered |
-| Reflection circle | 20 min | "What did you learn that surprised you?" |
-| Social buffer | 10 min | Unstructured chat |
+| Reflection go-round | 20 min | "What did you learn that surprised you?" — one sentence each |
+| Social buffer | 10 min | Unstructured chat, same room |
 
-**Examples of mini-skills:** reading a plot type, git command, cultural communication norm, statistical test choice, lab protocol trick.
+**Examples of mini-skills:** reading a plot type, a git command, a cultural communication norm, choosing a statistical test, a lab protocol trick.
 
 ---
 
 ## 4. Problem Clinic
 
-Bring real stuck points; group applies structured problem-solving.
+Bring real stuck points; the full group applies structured problem-solving.
 
 | Block | Duration | Activity |
 |-------|----------|----------|
 | Check-in & clinic norms | 15 min | Confidentiality, curiosity over judgment |
 | Project updates | 20 min | Each person flags one "clinic candidate" |
-| Clinic round 1 | 40 min | Two volunteers present problems (10 min each + 10 min group) |
+| Clinic round 1 | 40 min | Two volunteers present problems (10 min each + 10 min full-room discussion) |
 | Break | 15 min | |
-| Clinic round 2 | 40 min | Two more problems |
-| Figure review | 20 min | Use figure as case study for clinic method |
+| Clinic round 2 | 40 min | Two more problems, same format |
+| Figure review | 20 min | Use figure as case study for the clinic method |
 | Retro | 20 min | What formats helped? What to try next month? |
 
-**Structure for each clinic slot:** Presenter states problem → clarifying questions only (5 min) → ideas (5 min) → presenter reflects (2 min).
+**Structure for each clinic slot:** Presenter states problem → clarifying questions only (5 min) → ideas from the room (5 min) → presenter reflects (2 min).
 
 ---
 
 ## 5. Cross-Cultural Communication Lab
 
-Explicitly addresses hybrid, multicultural collaboration.
+Explicitly addresses multicultural collaboration — all discussion stays in the full room.
 
 | Block | Duration | Activity |
 |-------|----------|----------|
-| Icebreaker: communication maps | 25 min | "In my culture/field, good feedback sounds like…" (pairs, mixed remote/in-person) |
+| Icebreaker go-round | 25 min | "In my culture/field, good feedback sounds like…" — one minute each |
 | Project updates | 20 min | Include one collaboration need per person |
-| Scenario workshop | 45 min | 3 short scenarios (email tone, meeting dominance, authorship); small groups discuss |
+| Scenario workshop | 45 min | Read 3 short scenarios aloud (email tone, meeting dominance, authorship); after each, 15 min full-room discussion |
 | Break | 15 min | |
-| Figure or paper review | 25 min | Discuss figure *and* how authors communicate uncertainty |
-| Co-create team agreements | 30 min | Meeting norms, chat vs. speak-up, time zones, camera optional |
+| Figure or paper review | 25 min | Discuss the figure *and* how authors communicate uncertainty |
+| Co-create team agreements | 30 min | Full room builds meeting norms on a whiteboard |
 | Closing | 10 min | Commit to one norm experiment for the month |
 
-**Facilitation note:** Invite people to pass if a scenario feels too personal; offer written input via shared doc.
+**Facilitation note:** Invite people to pass if a scenario feels too personal; offer sticky notes for written input that the facilitator reads aloud.
 
 ---
 
-## 6. Demo Day + Poster Walk
+## 6. Sequential Demo Round
 
-Show work in progress visually; low-pressure for quieter participants.
+Show work in progress visually — each person presents to the whole room in turn.
 
 | Block | Duration | Activity |
 |-------|----------|----------|
-| Setup & poster/demo prep | 20 min | One slide or printed poster per person; remote = shared slide deck |
-| Poster walk | 50 min | 5 min at each station; bell or timer for rotation |
-| Project updates (integrated) | — | Covered during poster walk |
+| Setup | 10 min | Each person has one slide or printed handout ready |
+| Demo round | 50 min | 10 × 5 min presentations + questions from the room |
 | Break | 15 min | |
-| Figure or paper review | 25 min | Vote on which demo figure to critique |
-| Group feedback synthesis | 30 min | Host captures cross-cutting themes |
+| Figure or paper review | 25 min | Vote (show of hands) on which demo figure to critique together |
+| Group feedback synthesis | 30 min | Facilitator captures cross-cutting themes on the board; room adds aloud |
 | Awards & informal chat | 20 min | Fun categories: "best question," "most surprising method" |
+| Closing | 10 min | |
 
-**Hybrid tip:** Number stations; remote presenters stay on one slide and use breakout rooms for 1:1 follow-ups.
+**Why it works:** Quieter participants can prepare a fixed slot rather than competing to be heard in side conversations.
 
 ---
 
 ## 7. Journal Club → Replication Sketch
 
-Read together; design what you'd need to believe the result.
+Read together; the full room designs what you'd need to believe the result.
 
 | Block | Duration | Activity |
 |-------|----------|----------|
-| Pre-read reminder & warm-up | 15 min | One sentence: "My main takeaway" |
-| Structured paper discussion | 50 min | Claims, evidence, alternatives, ethics (15 min each section) |
+| Pre-read reminder & warm-up | 15 min | Go around: one sentence — "My main takeaway" |
+| Structured paper discussion | 50 min | Claims, evidence, alternatives, ethics (~12 min each section, full room) |
 | Break | 15 min | |
-| Replication sketch | 45 min | Small groups outline minimal experiment/analysis to test one claim |
-| Share-back | 25 min | Each group: 3-minute pitch |
+| Replication sketch | 45 min | Build one minimal experiment/analysis on the whiteboard; everyone contributes ideas in turn |
 | Project updates | 20 min | Link updates to papers or methods discussed |
 | Closing | 10 min | Vote on paper for next month |
 
-**Inclusion:** Provide paper summary in plain language beforehand; glossary for jargon.
+**Inclusion:** Provide paper summary in plain language beforehand; glossary for jargon on the board.
 
 ---
 
@@ -149,14 +151,14 @@ Co-design where the group is heading — good when membership is new or in flux.
 
 | Block | Duration | Activity |
 |-------|----------|----------|
-| Personal introductions (extended) | 30 min | Name, role, hope for the lab, one hobby |
-| Timeline exercise | 40 min | Individual: "In 12 months I want to have…" → cluster themes on board/Miro |
+| Personal introductions (extended) | 30 min | Go around: name, role, hope for the lab, one hobby |
+| Timeline exercise | 40 min | Each person writes "In 12 months I want to have…" on a sticky note; cluster themes on the board together |
 | Break | 15 min | |
 | Figure or paper review | 20 min | Anchor discussion in quality bar for outputs |
 | Project updates | 20 min | Frame as "steps toward the timeline" |
-| Priority voting | 25 min | Dot-vote on 5–7 shared priorities |
-| Action planning | 20 min | Who leads what; next meeting host |
-| Checkout | 10 min | |
+| Priority voting | 25 min | Dot-vote on 5–7 shared priorities (stick dots on the board) |
+| Action planning | 20 min | Full room decides who leads what; confirm next meeting host |
+| Checkout | 10 min | One word each, going around the room |
 
 **Output:** Shared one-page vision doc circulated after the meeting.
 
@@ -164,36 +166,36 @@ Co-design where the group is heading — good when membership is new or in flux.
 
 ## 9. External Guest + Fishbowl
 
-Guest presentation with structured audience participation.
+Guest presentation with structured full-room audience participation.
 
 | Block | Duration | Activity |
 |-------|----------|----------|
-| Project updates | 20 min | Lightning format |
-| Guest talk | 45 min | 30 min talk + 15 min Q&A |
+| Project updates | 20 min | Lightning format, full room |
+| Guest talk | 45 min | 30 min talk + 15 min Q&A from the room |
 | Break | 15 min | |
-| Fishbowl discussion | 40 min | 4 chairs "in the fishbowl"; rotate in from audience (remote raises hand to join virtual chair) |
+| Fishbowl discussion | 40 min | 4 chairs at the front; only fishbowl members speak; one empty chair always open |
 | Figure review | 20 min | Guest or host paper |
-| Host debrief with guest | 15 min | Optional; others network |
-| Informal extension | 15 min | Open room for follow-ups |
+| Host debrief with guest | 15 min | Optional; rest of room listens or chats quietly at their seats |
+| Informal extension | 15 min | Open Q&A with guest, full room |
 
-**Fishbowl rule:** Only fishbowl members speak; one empty chair always open for someone to join.
+**Fishbowl rule:** Only fishbowl members speak; anyone in the room can occupy the empty chair when ready.
 
 ---
 
 ## 10. Playful Science + Structured Reflection
 
-Balances creativity with your standing agenda items.
+Balances creativity with your standing agenda items — all activities stay in the full room.
 
 | Block | Duration | Activity |
 |-------|----------|----------|
-| Warm-up game | 20 min | "Two truths and a hypothesis" or science Pictionary (hybrid-friendly) |
+| Warm-up game | 20 min | "Two truths and a hypothesis" — go around the room |
 | Project updates | 20 min | Standard format |
-| Creative challenge | 45 min | Teams redesign a figure, tweet-thread a paper, or pitch a project as a movie trailer |
+| Collective creative challenge | 45 min | Full room builds one movie-trailer pitch, tweet-thread, or figure redesign together on the board |
 | Break | 15 min | |
-| Present creative outputs | 30 min | 5 min per team |
+| Present & celebrate output | 15 min | Read out / show the collective creation |
 | Figure or paper review | 20 min | Return to serious critique |
-| Reflection | 20 min | What made collaboration easy/hard today? |
-| Closing | 10 min | Photo/screenshot of group |
+| Reflection go-round | 20 min | "What made collaboration easy/hard today?" — one sentence each |
+| Closing | 5 min | Group photo |
 
 **Why include play:** Lowers hierarchy; helps people who don't know each other find shared humor before critique.
 
@@ -208,18 +210,19 @@ Balances creativity with your standing agenda items.
 | Showcasing diverse skills | 3, 6 |
 | Long-term lab direction | 8 |
 | External inspiration | 9 |
-| Reliable hybrid rhythm | 1, 2, 5 |
+| A calm, predictable rhythm | 1, 2, 5 |
 
 ---
 
-## Hybrid Checklist (Any Structure)
+## Single-Room Facilitation Checklist
 
-- [ ] Test AV before start; designate a **remote advocate** who monitors chat and raised hands
+- [ ] Arrange seating in a circle or U-shape so everyone can see each other
 - [ ] Share agenda and materials **48 hours** ahead
-- [ ] Use the same timer for breaks (in-person and remote)
-- [ ] Record only with consent; offer async summary for those who cannot attend live
-- [ ] Rotate speaking order so the same people don't always go first
-- [ ] Keep one shared document open for live notes and links
+- [ ] Designate a **facilitator** who manages time, speaking order, and the pass option
+- [ ] Use a visible timer and talking-piece or hand-raise queue to prevent a few voices dominating
+- [ ] Rotate speaking order (e.g. start with a different person each round) so the same people don't always go first
+- [ ] Keep a whiteboard or shared doc visible for live notes
+- [ ] Plan breaks when everyone leaves the room together and returns at the same time
 
 ---
 
@@ -227,13 +230,13 @@ Balances creativity with your standing agenda items.
 
 If you want a safe default that honors existing lab tradition:
 
-1. **0:00–0:20** — Arrival, hybrid tech check, brief introductions  
+1. **0:00–0:20** — Arrival, brief go-round introductions  
 2. **0:20–0:40** — Project updates (lightning)  
 3. **0:40–0:55** — Break  
 4. **0:55–1:20** — Figure or paper review  
 5. **1:20–2:20** — Host's main agenda (pick one block from ideas above)  
 6. **2:20–2:35** — Break  
 7. **2:35–2:55** — Synthesis, action items, next host  
-8. **2:55–3:00** — One-word or one-gesture checkout  
+8. **2:55–3:00** — One-word checkout, going around the room  
 
 Good luck with Friday's meeting — adapt any structure to what your group needs most this month.
