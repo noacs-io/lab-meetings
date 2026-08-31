@@ -1,0 +1,314 @@
+/* Research infographic — single-page poster layout */
+
+body {
+  font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+  background: #f0f4f8;
+  margin: 0;
+  padding: 0;
+}
+
+.quarto-title-block,
+header.headroom,
+nav.sidebar,
+#TOC,
+footer {
+  display: none !important;
+}
+
+main.content {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 0;
+}
+
+.infographic {
+  background: #ffffff;
+  box-shadow: 0 8px 32px rgba(15, 23, 42, 0.12);
+  margin: 1.5rem auto;
+  overflow: hidden;
+}
+
+/* Hero */
+.hero {
+  background: linear-gradient(135deg, #0f172a 0%, #1e3a5f 45%, #0d9488 100%);
+  color: #ffffff;
+  padding: 2.5rem 2rem 2rem;
+  text-align: center;
+}
+
+.hero-name {
+  font-size: 2.4rem;
+  font-weight: 800;
+  margin: 0 0 0.25rem;
+  letter-spacing: -0.02em;
+}
+
+.hero-tagline {
+  font-size: 1.25rem;
+  font-weight: 400;
+  opacity: 0.92;
+  margin: 0 0 1.25rem;
+}
+
+.hero-meta {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  opacity: 0.88;
+  max-width: 640px;
+  margin: 0 auto;
+}
+
+.hero-meta a {
+  color: #99f6e4;
+}
+
+/* Stats row */
+.stat-row {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0;
+  border-bottom: 3px solid #0d9488;
+}
+
+.stat {
+  padding: 1.25rem 1rem;
+  text-align: center;
+  background: #f8fafc;
+  border-right: 1px solid #e2e8f0;
+}
+
+.stat:last-child {
+  border-right: none;
+}
+
+.stat h3 {
+  font-size: 1.75rem;
+  font-weight: 800;
+  color: #0d9488;
+  margin: 0 0 0.35rem;
+}
+
+.stat p,
+.stat {
+  font-size: 0.85rem;
+  line-height: 1.45;
+  color: #334155;
+  margin: 0;
+}
+
+/* Section titles */
+.section-title {
+  padding: 1.5rem 2rem 0.75rem;
+}
+
+.section-title h2 {
+  font-size: 1.1rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #64748b;
+  margin: 0;
+  border-left: 4px solid #0d9488;
+  padding-left: 0.75rem;
+}
+
+/* Field cards */
+.field-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 1rem;
+  padding: 0 2rem 1.5rem;
+}
+
+.field-card {
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  padding: 1.1rem 1rem;
+}
+
+.field-card.primary {
+  background: linear-gradient(160deg, #ecfdf5, #f0fdfa);
+  border-color: #99f6e4;
+}
+
+.field-card h3 {
+  font-size: 1rem;
+  margin: 0 0 0.5rem;
+  color: #0f172a;
+}
+
+.field-card p {
+  font-size: 0.85rem;
+  line-height: 1.5;
+  margin: 0;
+  color: #475569;
+}
+
+/* Mermaid flow */
+.flow-section {
+  padding: 0 2rem 1.5rem;
+  background: #fafbfc;
+  border-top: 1px solid #e2e8f0;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.flow-section > p:first-child {
+  font-size: 1.1rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #64748b;
+  margin: 1.5rem 0 0.75rem;
+  border-left: 4px solid #0d9488;
+  padding-left: 0.75rem;
+  font-weight: 600;
+}
+
+/* Contributions */
+.contrib-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.85rem;
+  padding: 0 2rem 1.5rem;
+}
+
+.contrib {
+  background: #ffffff;
+  border-left: 4px solid #1e3a5f;
+  padding: 0.85rem 1rem;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.06);
+  border-radius: 0 8px 8px 0;
+}
+
+.contrib h4 {
+  font-size: 0.95rem;
+  margin: 0 0 0.35rem;
+  color: #0f172a;
+}
+
+.contrib p {
+  font-size: 0.82rem;
+  line-height: 1.45;
+  margin: 0;
+  color: #475569;
+}
+
+/* Flagship trial */
+.flagship {
+  margin: 0 2rem 1.5rem;
+  background: linear-gradient(135deg, #1e3a5f, #0f172a);
+  color: #ffffff;
+  border-radius: 12px;
+  padding: 1.25rem 1.5rem;
+}
+
+.flagship h2 {
+  font-size: 1rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #99f6e4;
+  margin: 0 0 0.75rem;
+}
+
+.flagship-inner {
+  font-size: 0.9rem;
+  line-height: 1.55;
+}
+
+.flagship-inner em {
+  opacity: 0.75;
+  font-size: 0.82rem;
+}
+
+/* Roles */
+.roles-section {
+  background: #f8fafc;
+  padding-bottom: 1rem;
+}
+
+.roles-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0.75rem;
+  padding: 0 2rem 1rem;
+}
+
+.role {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  padding: 0.85rem;
+  text-align: center;
+  font-size: 0.82rem;
+  line-height: 1.45;
+  color: #475569;
+}
+
+.role strong {
+  display: block;
+  color: #0f172a;
+  font-size: 0.88rem;
+  margin-bottom: 0.25rem;
+}
+
+/* Closing quote */
+.closing {
+  padding: 1.5rem 2rem;
+  text-align: center;
+}
+
+.closing h3 {
+  font-size: 0.95rem;
+  color: #64748b;
+  margin: 0 0 0.75rem;
+}
+
+.closing blockquote {
+  margin: 0;
+  padding: 1rem 1.25rem;
+  background: #ecfdf5;
+  border-radius: 10px;
+  border: none;
+  font-size: 1rem;
+  line-height: 1.55;
+  color: #134e4a;
+  font-style: normal;
+}
+
+/* Footer */
+.footer {
+  background: #0f172a;
+  color: #94a3b8;
+  text-align: center;
+  padding: 1rem;
+  font-size: 0.8rem;
+}
+
+.footer a {
+  color: #99f6e4;
+}
+
+/* Print / PDF */
+@media print {
+  body {
+    background: white;
+  }
+
+  .infographic {
+    box-shadow: none;
+    margin: 0;
+  }
+}
+
+@media (max-width: 720px) {
+  .stat-row,
+  .field-grid,
+  .contrib-grid,
+  .roles-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .stat {
+    border-right: none;
+    border-bottom: 1px solid #e2e8f0;
+  }
+}

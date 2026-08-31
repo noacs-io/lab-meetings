@@ -1,0 +1,157 @@
+---
+title: ""
+format:
+  html:
+    page-layout: full
+    embed-resources: true
+    toc: false
+    theme: cosmo
+    css: research-infographic.css
+---
+
+::: {.infographic}
+
+::: {.hero}
+# Martin Gerdin Wärnberg {.hero-name}
+## Improving trauma systems & acute care globally {.hero-tagline}
+
+::: {.hero-meta}
+**Associate Professor of Clinical Epidemiology** · Karolinska Institutet  
+**Specialist Physician** · Anaesthesia & Intensive Care · Karolinska University Hospital  
+**Team lead** · [No Accidents: Improving Trauma Systems](https://github.com/noacs-io)
+:::
+:::
+
+::: {.stat-row}
+::: {.stat}
+### 5.6M
+deaths/year from injury worldwide — mostly preventable with better systems
+:::
+::: {.stat}
+### 3 continents
+research partnerships across Sweden, India, Malawi, Sri Lanka & beyond
+:::
+::: {.stat}
+### 1 question
+How do **system-level interventions** improve trauma & critical care outcomes?
+:::
+:::
+
+::: {.section-title}
+## Core research field
+:::
+
+::: {.field-grid}
+::: {.field-card .primary}
+### 🌍 Global health systems
+Trauma care is not only clinical skill — it is **organisation, policy, quality improvement, and evidence**. I study how hospitals and health systems can deliver better acute care at scale.
+:::
+
+::: {.field-card}
+### 🚑 Trauma & acute care epidemiology
+Registry-based cohort studies, prediction models, audit filters, and **opportunities for improvement (OFI)** — turning patient data into actionable system change.
+:::
+
+::: {.field-card}
+### 🏥 Essential emergency & critical care (EECC)
+Defining and prioritising the **minimum care every critically ill patient should receive**, regardless of setting or income level.
+:::
+:::
+
+::: {.flow-section}
+## From evidence to better outcomes
+
+```{mermaid}
+%%| fig-width: 10
+flowchart LR
+  A[Injury & critical illness] --> B[Measure care quality]
+  B --> C[Identify gaps & OFIs]
+  C --> D[Test interventions]
+  D --> E[Improve patient outcomes]
+  style A fill:#fee2e2,stroke:#b91c1c
+  style E fill:#dcfce7,stroke:#15803d
+```
+:::
+
+::: {.section-title}
+## Key contributions
+:::
+
+::: {.contrib-grid}
+::: {.contrib}
+#### Evidence in disasters
+Co-authored *Optimal Evidence in Difficult Settings* (PLOS Medicine) with **Evidence Aid** — arguing disaster health decisions should meet the same evidence standards as routine care.
+:::
+
+::: {.contrib}
+#### Trauma prediction models
+Developed and validated **prognostic models** for early mortality in urban India; work on triage performance and external validation of international scores (CRASH, GCS).
+:::
+
+::: {.contrib}
+#### Quality improvement science
+Pioneered **audit filter** research and OFI prediction using registries and machine learning — linking process failures to preventable harm in Sweden and India.
+:::
+
+::: {.contrib}
+#### Global critical illness burden
+Co-led a **point-prevalence study** across Malawi, Sri Lanka & Sweden — quantifying hospital burden of critical illness in diverse settings.
+:::
+
+::: {.contrib}
+#### EECC research priorities
+Led a **modified Delphi process** establishing the top ten global research priorities for Essential Emergency and Critical Care.
+:::
+
+::: {.contrib}
+#### Humanitarian & conflict settings
+Evaluated foreign field hospitals after the **2010 Haiti earthquake** and trauma care at MSF Kunduz — frameworks for organised acute care in crises.
+:::
+:::
+
+::: {.flagship}
+## Flagship trial · ADVANCE TRAUMA
+
+::: {.flagship-inner}
+**Stepped-wedge cluster randomised trial** (Swedish Research Council, 2024–2028)  
+Testing whether **Advanced Trauma Life Support® (ATLS)** training improves adult trauma patient outcomes compared with standard care — India & Sweden partnership network.
+
+*Pilot feasibility published · Systematic review & meta-analysis on trauma life support training · Protocol in Trials 2026*
+:::
+:::
+
+::: {.roles-section}
+::: {.section-title}
+## Leadership & education
+:::
+
+::: {.roles-grid}
+::: {.role}
+**Research team lead**  
+No Accidents: Improving Trauma Systems
+:::
+::: {.role}
+**Programme Director**  
+Master's Programme in Global Health, KI
+:::
+::: {.role}
+**Course coordinator**  
+Degree Project in Global Health
+:::
+::: {.role}
+**Clinical bridge**  
+Anaesthesia & ICU physician — connects bedside practice to systems research
+:::
+:::
+:::
+
+::: {.closing}
+### One sentence summary
+> I combine **clinical epidemiology**, **health systems research**, and **global partnerships** to find out which trauma and critical care interventions actually save lives — then help health systems implement them.
+:::
+
+::: {.footer}
+Karolinska Institutet · Department of Global Public Health · [ki.se/en/people/martin-gerdin](https://ki.se/en/people/martin-gerdin)
+:::
+
+:::
