@@ -1,6 +1,6 @@
 ---
-title: "Lab Meeting Structure Ideas — Friday Session"
-subtitle: "Three-hour in-person meeting · ~10 participants · one room · diverse backgrounds"
+title: "Lab Meeting — Friday Session"
+subtitle: "Three-hour in-person meeting · ~10 participants · one room"
 author: "Lab meeting host"
 date: today
 format:
@@ -11,232 +11,222 @@ format:
     theme: cosmo
 ---
 
-## Context
+## Purpose
 
-This document proposes **10 ways to structure a three-hour in-person lab meeting** for a group of roughly ten people in **one shared room**. Everyone stays together for the full session — no breakouts, no rotating tables, no splitting into subgroups.
+This meeting brings together a group of roughly ten people who **do not all know each other** and come from **different disciplines and cultures**. The goal is threefold:
 
-The group comes from different disciplines, cultures, and levels of familiarity with one another. Each idea includes a suggested timeline, activities that work with the whole room, and notes on inclusion and connection-building.
+1. **Introduce yourselves quickly but substantively** — through a one-page research infographic  
+2. **Spot overlap** — and sketch ideas for new collaborative projects  
+3. **Discuss one paper together** — as a shared intellectual anchor for the afternoon  
 
-Your lab already uses two recurring components—**project updates** and **figure or paper review**—so several structures below weave those in. Feel free to mix elements across ideas.
-
----
-
-## 1. The "Slow Start, Deep Dive" Arc
-
-A gentle opening that builds trust before intellectual intensity.
-
-| Block | Duration | Activity |
-|-------|----------|----------|
-| Arrival & check-in | 20 min | Go around the room: name + one non-work fact |
-| Project updates (lightning) | 20 min | 2 min each; one question max per person |
-| Coffee / stretch break | 15 min | Everyone back at the same time |
-| Figure or paper review | 25 min | One figure, structured critique (see, think, wonder) |
-| Deep dive presentation | 60 min | Host or guest presents; pause every 15 min for full-room reflection (1 min silent think, then open floor) |
-| Open discussion & next steps | 20 min | Capture action items on whiteboard or shared doc |
-
-**Why it works:** The slow start reduces anxiety for newcomers; timed pauses give quieter voices a structured moment to speak up.
+Everyone stays in **one room** for the full session. No breakouts or subgroups.
 
 ---
 
-## 2. Round-Robin Dialogue Circle
+## Before the meeting · Homework (~30–60 min)
 
-Three sequential full-room conversations on big themes — no subgroups, just the same circle answering each question in turn.
+Each participant creates a **one-page infographic** summarising their main research field and contributions — the way you might explain your work to a clever colleague from another discipline.
 
-| Block | Duration | Activity |
-|-------|----------|----------|
-| Welcome & ground rules | 15 min | One mic/speaking norm; explain pass option |
-| Round 1 | 25 min | Go around: "What problem keeps you up at night?" (2 min max each) |
-| Round 2 | 25 min | Same order: "What have you tried so far?" |
-| Round 3 | 25 min | Same order: "What could this lab do together?" |
-| Synthesis on the board | 30 min | Facilitator clusters themes; room adds and edits aloud |
-| Project updates (lightning) | 20 min | One slide each, full room |
-| Closing | 10 min | One word checkout, going around the room |
+### What to include
 
-**Facilitation tip:** Use a talking piece or hand-raise queue so cross-talk doesn't dominate. Keep a visible timer.
+Aim for a single screen or printed page. Suggested sections (adapt freely):
 
----
+- **Name & one-line tagline** — what you study in plain language  
+- **2–3 pillars** — your core research themes  
+- **3–6 contributions** — papers, trials, methods, or projects you are proud of  
+- **One flagship piece of work** — the thing you would want a collaborator to know about  
+- **One sentence summary** — how you would describe your research at a dinner party  
 
-## 3. Lightning Skill Round
+See [`research-infographic.qmd`](research-infographic.qmd) in this repo for a host example (render with `quarto render research-infographic.qmd`).
 
-Everyone teaches something small to the full room — celebrates diverse expertise without splitting up.
+### How to make it
 
-| Block | Duration | Activity |
-|-------|----------|----------|
-| Introductions & skill lineup | 15 min | Each person names one skill they will demo (5 min each) |
-| Skill round | 50 min | 10 × 5 min demos at the front of the room (or from seat with screen share) |
-| Break | 15 min | |
-| Figure or paper review | 20 min | Connect a paper to a skill just demonstrated |
-| Project updates | 20 min | Focus on skills needed / skills offered |
-| Reflection go-round | 20 min | "What did you learn that surprised you?" — one sentence each |
-| Social buffer | 10 min | Unstructured chat, same room |
+Use **whatever tool you prefer** — there is no right answer:
 
-**Examples of mini-skills:** reading a plot type, a git command, a cultural communication norm, choosing a statistical test, a lab protocol trick.
+| Tool type | Examples |
+|-----------|----------|
+| AI-assisted | ChatGPT, Claude, Gemini, Copilot — ask for a "one-page research infographic" and iterate |
+| Slide / doc | PowerPoint, Google Slides, Keynote, Canva, Figma |
+| Code | Quarto, LaTeX poster, HTML + CSS |
+| Hand-drawn | Sketch, photograph, or scan — perfectly fine |
+
+**Deadline:** Share your infographic (PDF, PNG, link, or file) with the group **48 hours before** the meeting so people can skim ahead if they wish. Not required, but helpful.
 
 ---
 
-## 4. Problem Clinic
+## Recommended agenda · Three hours
 
-Bring real stuck points; the full group applies structured problem-solving.
-
-| Block | Duration | Activity |
-|-------|----------|----------|
-| Check-in & clinic norms | 15 min | Confidentiality, curiosity over judgment |
-| Project updates | 20 min | Each person flags one "clinic candidate" |
-| Clinic round 1 | 40 min | Two volunteers present problems (10 min each + 10 min full-room discussion) |
-| Break | 15 min | |
-| Clinic round 2 | 40 min | Two more problems, same format |
-| Figure review | 20 min | Use figure as case study for the clinic method |
-| Retro | 20 min | What formats helped? What to try next month? |
-
-**Structure for each clinic slot:** Presenter states problem → clarifying questions only (5 min) → ideas from the room (5 min) → presenter reflects (2 min).
+| Time | Duration | Block |
+|------|----------|-------|
+| 0:00 | 10 min | Welcome & how the meeting works |
+| 0:10 | 50 min | **Infographic presentations** |
+| 1:00 | 15 min | Break |
+| 1:15 | 40 min | **Finding overlap & collaborative projects** |
+| 1:55 | 10 min | Short break |
+| 2:05 | 45 min | **Paper discussion** |
+| 2:50 | 10 min | Closing & follow-ups |
 
 ---
 
-## 5. Cross-Cultural Communication Lab
+## Block 1 · Welcome (10 min)
 
-Explicitly addresses multicultural collaboration — all discussion stays in the full room.
+Host covers:
 
-| Block | Duration | Activity |
-|-------|----------|----------|
-| Icebreaker go-round | 25 min | "In my culture/field, good feedback sounds like…" — one minute each |
-| Project updates | 20 min | Include one collaboration need per person |
-| Scenario workshop | 45 min | Read 3 short scenarios aloud (email tone, meeting dominance, authorship); after each, 15 min full-room discussion |
-| Break | 15 min | |
-| Figure or paper review | 25 min | Discuss the figure *and* how authors communicate uncertainty |
-| Co-create team agreements | 30 min | Full room builds meeting norms on a whiteboard |
-| Closing | 10 min | Commit to one norm experiment for the month |
-
-**Facilitation note:** Invite people to pass if a scenario feels too personal; offer sticky notes for written input that the facilitator reads aloud.
+- **Speaking order** — alphabetical, random draw, or volunteer queue; rotate who goes first at future meetings  
+- **Timer norms** — 4 min present + 1 min question, or strict 5 min total; facilitator keeps time visibly  
+- **Pass option** — OK to keep the question short or skip if time is tight  
+- **Paper** — remind everyone which paper will be discussed (sent with the agenda)  
+- **Output today** — we leave with at least **1–3 collaboration ideas** written on the board, not just good vibes  
 
 ---
 
-## 6. Sequential Demo Round
+## Block 2 · Infographic presentations (50 min)
 
-Show work in progress visually — each person presents to the whole room in turn.
+**Format:** 10 people × **5 minutes** each, full room.
 
-| Block | Duration | Activity |
-|-------|----------|----------|
-| Setup | 10 min | Each person has one slide or printed handout ready |
-| Demo round | 50 min | 10 × 5 min presentations + questions from the room |
-| Break | 15 min | |
-| Figure or paper review | 25 min | Vote (show of hands) on which demo figure to critique together |
-| Group feedback synthesis | 30 min | Facilitator captures cross-cutting themes on the board; room adds aloud |
-| Awards & informal chat | 20 min | Fun categories: "best question," "most surprising method" |
-| Closing | 10 min | |
+Each person:
 
-**Why it works:** Quieter participants can prepare a fixed slot rather than competing to be heard in side conversations.
+1. Shows their infographic on screen (or holds up a print)  
+2. Walks through it in **4 minutes** — hit tagline, pillars, and one flagship contribution  
+3. Takes **one question** from the room (or two quick ones if ahead of schedule)  
 
----
+### Facilitation tips
 
-## 7. Journal Club → Replication Sketch
+- Use a **visible countdown timer**; cut gently at 4:00 for questions  
+- Ask presenters **not to read every bullet** — the infographic is the handout; the talk adds story and motivation  
+- Remote-friendly backup: if someone cannot attend, they send a 3-min recorded walkthrough and someone else shows the file  
+- Host goes **first or last** — first sets the tone; last avoids the awkward "host demo" opening  
 
-Read together; the full room designs what you'd need to believe the result.
+### Optional prompt for presenters
 
-| Block | Duration | Activity |
-|-------|----------|----------|
-| Pre-read reminder & warm-up | 15 min | Go around: one sentence — "My main takeaway" |
-| Structured paper discussion | 50 min | Claims, evidence, alternatives, ethics (~12 min each section, full room) |
-| Break | 15 min | |
-| Replication sketch | 45 min | Build one minimal experiment/analysis on the whiteboard; everyone contributes ideas in turn |
-| Project updates | 20 min | Link updates to papers or methods discussed |
-| Closing | 10 min | Vote on paper for next month |
-
-**Inclusion:** Provide paper summary in plain language beforehand; glossary for jargon on the board.
+> "If you wanted to collaborate with someone in this room, what would you need them to know about your work?"
 
 ---
 
-## 8. Future Lab Visioning
+## Block 3 · Finding overlap & collaborative projects (40 min)
 
-Co-design where the group is heading — good when membership is new or in flux.
+After everyone has presented, the full room maps **where interests connect** and turns overlap into **concrete project seeds**.
 
-| Block | Duration | Activity |
-|-------|----------|----------|
-| Personal introductions (extended) | 30 min | Go around: name, role, hope for the lab, one hobby |
-| Timeline exercise | 40 min | Each person writes "In 12 months I want to have…" on a sticky note; cluster themes on the board together |
-| Break | 15 min | |
-| Figure or paper review | 20 min | Anchor discussion in quality bar for outputs |
-| Project updates | 20 min | Frame as "steps toward the timeline" |
-| Priority voting | 25 min | Dot-vote on 5–7 shared priorities (stick dots on the board) |
-| Action planning | 20 min | Full room decides who leads what; confirm next meeting host |
-| Checkout | 10 min | One word each, going around the room |
+### Step 1 · Theme harvest (10 min)
 
-**Output:** Shared one-page vision doc circulated after the meeting.
+Facilitator stands at the whiteboard and asks the room aloud:
 
----
+- "What **themes** came up more than once?" (methods, settings, populations, interventions…)  
+- "What **surprised** you — where did two people seem to be working on adjacent problems without knowing it?"  
 
-## 9. External Guest + Fishbowl
+Write themes as short phrases; no long debate yet.
 
-Guest presentation with structured full-room audience participation.
+### Step 2 · Overlap matrix (15 min)
 
-| Block | Duration | Activity |
-|-------|----------|----------|
-| Project updates | 20 min | Lightning format, full room |
-| Guest talk | 45 min | 30 min talk + 15 min Q&A from the room |
-| Break | 15 min | |
-| Fishbowl discussion | 40 min | 4 chairs at the front; only fishbowl members speak; one empty chair always open |
-| Figure review | 20 min | Guest or host paper |
-| Host debrief with guest | 15 min | Optional; rest of room listens or chats quietly at their seats |
-| Informal extension | 15 min | Open Q&A with guest, full room |
+Draw a simple grid on the board (or use sticky notes on a wall):
 
-**Fishbowl rule:** Only fishbowl members speak; anyone in the room can occupy the empty chair when ready.
+|  | Person A | Person B | Person C | … |
+|--|----------|----------|----------|---|
+| **Shared methods** | | | | |
+| **Shared settings / data** | | | | |
+| **Complementary skills** | | | | |
 
----
+Go around: each person names **one person** whose work intersects with theirs and **one sentence** on how. Facilitator fills in the grid. Duplicates are good — they signal strong overlap.
 
-## 10. Playful Science + Structured Reflection
+### Step 3 · Project pitches (15 min)
 
-Balances creativity with your standing agenda items — all activities stay in the full room.
+Open the floor: anyone can propose a **collaboration sketch** in 2 minutes:
 
-| Block | Duration | Activity |
-|-------|----------|----------|
-| Warm-up game | 20 min | "Two truths and a hypothesis" — go around the room |
-| Project updates | 20 min | Standard format |
-| Collective creative challenge | 45 min | Full room builds one movie-trailer pitch, tweet-thread, or figure redesign together on the board |
-| Break | 15 min | |
-| Present & celebrate output | 15 min | Read out / show the collective creation |
-| Figure or paper review | 20 min | Return to serious critique |
-| Reflection go-round | 20 min | "What made collaboration easy/hard today?" — one sentence each |
-| Closing | 5 min | Group photo |
+- **Working title** of a possible joint project  
+- **Who** might be involved (no need for full commitment today)  
+- **One concrete next step** (e.g. "30-min coffee", "share a dataset codebook", "co-write a methods paragraph")  
 
-**Why include play:** Lowers hierarchy; helps people who don't know each other find shared humor before critique.
+Capture 3–5 sketches on the board. Group **dot-votes** (two dots each) on which ideas to pursue — not binding, but clarifies energy in the room.
+
+**Why this works for a new group:** The infographics do the heavy lifting of self-introduction; this block converts introductions into **actionable collaboration**, which is harder to achieve with generic icebreakers.
 
 ---
 
-## Choosing Among These
+## Block 4 · Paper discussion (45 min)
 
-| If your priority is… | Consider ideas… |
-|----------------------|-----------------|
-| Building relationships across cultures | 2, 5, 8, 10 |
-| Making progress on stuck projects | 4, 6, 7 |
-| Showcasing diverse skills | 3, 6 |
-| Long-term lab direction | 8 |
-| External inspiration | 9 |
-| A calm, predictable rhythm | 1, 2, 5 |
+Discuss **one paper chosen in advance** — ideally connected to at least two people's work (link it when sending the infographic homework).
+
+Your lab tradition often uses a **figure or paper review** (~15 min); this session is longer and goes deeper on a **full paper**.
+
+### Suggested structure
+
+| Segment | Time | Focus |
+|---------|------|-------|
+| Warm-up go-round | 5 min | One sentence each: main takeaway from the paper |
+| What problem & why care? | 5 min | Full room |
+| Methods & data | 10 min | What did they do; what would we challenge? |
+| Results & figure walk-through | 10 min | Main figure(s) on screen; structured critique |
+| So what & limitations | 10 min | Generalisability, bias, what's missing |
+| Link to us | 5 min | "Does this connect to anything we heard in the infographics or overlap session?" |
+
+### Paper selection tips
+
+- Send the paper (PDF + optional plain-language summary) **with the meeting invite**  
+- Prefer a paper **authored by someone in the room or the host's group** if submitting soon — or a landmark paper in a shared field  
+- For a multicultural group: flag jargon on a shared glossary slide; invite "I didn't follow this part" as a valid contribution  
 
 ---
 
-## Single-Room Facilitation Checklist
+## Block 5 · Closing (10 min)
 
-- [ ] Arrange seating in a circle or U-shape so everyone can see each other
-- [ ] Share agenda and materials **48 hours** ahead
-- [ ] Designate a **facilitator** who manages time, speaking order, and the pass option
-- [ ] Use a visible timer and talking-piece or hand-raise queue to prevent a few voices dominating
-- [ ] Rotate speaking order (e.g. start with a different person each round) so the same people don't always go first
-- [ ] Keep a whiteboard or shared doc visible for live notes
-- [ ] Plan breaks when everyone leaves the room together and returns at the same time
+- Read back the **top 2–3 collaboration sketches** from the overlap session  
+- Assign **one volunteer** to send a follow-up email with a photo of the board + links to infographics  
+- Confirm **next meeting host** and date  
+- One-word checkout, going around the room  
 
 ---
 
-## Suggested Three-Hour Template (Mix-and-Match)
+## Timing variants
 
-If you want a safe default that honors existing lab tradition:
+Adjust if your group is smaller or you want more paper time.
 
-1. **0:00–0:20** — Arrival, brief go-round introductions  
-2. **0:20–0:40** — Project updates (lightning)  
-3. **0:40–0:55** — Break  
-4. **0:55–1:20** — Figure or paper review  
-5. **1:20–2:20** — Host's main agenda (pick one block from ideas above)  
-6. **2:20–2:35** — Break  
-7. **2:35–2:55** — Synthesis, action items, next host  
-8. **2:55–3:00** — One-word checkout, going around the room  
+### Nine participants (45 min presentations)
 
-Good luck with Friday's meeting — adapt any structure to what your group needs most this month.
+| Block | Duration |
+|-------|----------|
+| Infographic presentations | 9 × 5 min = 45 min |
+| Overlap session | 45 min (more time for project pitches) |
+| Paper discussion | 50 min |
+| Other blocks | unchanged |
+
+### Strict schedule, no optional fluff
+
+Drop the second short break and run paper discussion in 40 min by shortening the warm-up and "link to us" segments.
+
+---
+
+## Facilitation checklist
+
+- [ ] Send agenda, paper PDF, and link to `research-infographic.qmd` example **≥ 1 week** ahead  
+- [ ] Remind people to create and share infographics **48 hours** before  
+- [ ] Test projector / HDMI; have a backup PDF folder of all infographics on a USB stick  
+- [ ] Arrange **circle or U-shape** seating  
+- [ ] Prepare whiteboard markers and sticky dots for voting  
+- [ ] Designate a **timekeeper** (can be someone other than the host)  
+- [ ] Rotate speaking order so the same people do not always present first  
+
+---
+
+## Alternative formats (same spirit)
+
+If you run a similar meeting again, keep the infographic + overlap core and swap the anchor session:
+
+| Variant | Replace paper block with… |
+|---------|---------------------------|
+| **Figure focus** | Deep dive on the **main figure** of one person's near-submission paper (25 min) + link to infographics (20 min) |
+| **Methods swap** | Two volunteers compare **how** they would answer a shared research question differently (45 min) |
+| **Grant season** | After overlap session, 30 min pitch practice for one shared funding call + 15 min group feedback |
+
+---
+
+## One-page summary for the invite email
+
+> **Friday lab meeting · 3 hours · one room**  
+>  
+> **Before:** Create a one-page infographic of your research (any tool — AI, slides, Quarto, pen and paper). Share it 48 h ahead. See repo example: `research-infographic.qmd`.  
+>  
+> **Agenda:** 5-min infographic talks → map overlaps & sketch collaborative projects → discuss [PAPER TITLE].  
+>  
+> **Bring:** Your infographic on a laptop or printed; read the paper if you can.
+
+Good luck with Friday — the infographics should make introductions memorable, and the overlap session gives you something concrete to follow up on.
