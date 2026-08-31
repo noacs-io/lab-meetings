@@ -13,7 +13,7 @@ format:
 
 ::: {.hero}
 # Martin Gerdin Wärnberg {.hero-name}
-## Improving trauma systems & acute care globally {.hero-tagline}
+## Testing interventions to improve trauma systems in urban India {.hero-tagline}
 
 ::: {.hero-meta}
 **Associate Professor of Clinical Epidemiology** · Karolinska Institutet  
@@ -24,16 +24,16 @@ format:
 
 ::: {.stat-row}
 ::: {.stat}
-### 5.6M
-deaths/year from injury worldwide — mostly preventable with better systems
+### 15+ years
+Sweden–India research partnership in **urban trauma centres**
 :::
 ::: {.stat}
-### 3 continents
-research partnerships across Sweden, India, Malawi, Sri Lanka & beyond
+### Multicentre network
+Prospective registries & trials across **public university hospitals**
 :::
 ::: {.stat}
-### 1 question
-How do **system-level interventions** improve trauma & critical care outcomes?
+### System interventions
+**ATLS training · trauma QI programmes · audit filters · dedicated trauma centres**
 :::
 :::
 
@@ -43,69 +43,95 @@ How do **system-level interventions** improve trauma & critical care outcomes?
 
 ::: {.field-grid}
 ::: {.field-card .primary}
-### 🌍 Global health systems
-Trauma care is not only clinical skill — it is **organisation, policy, quality improvement, and evidence**. I study how hospitals and health systems can deliver better acute care at scale.
+### 🏥 Trauma systems in urban India
+Most injury deaths are preventable — but only if **hospitals, processes, and training** work as a system. I study how to build, measure, and improve trauma care in busy public hospitals.
 :::
 
 ::: {.field-card}
-### 🚑 Trauma & acute care epidemiology
-Registry-based cohort studies, prediction models, audit filters, and **opportunities for improvement (OFI)** — turning patient data into actionable system change.
+### 📊 Registry-based epidemiology
+Large **prospective trauma registries** power prediction models, triage evaluation, audit filters, and identification of **opportunities for improvement (OFI)** — turning data into system change.
 :::
 
 ::: {.field-card}
-### 🏥 Essential emergency & critical care (EECC)
-Defining and prioritising the **minimum care every critically ill patient should receive**, regardless of setting or income level.
+### 🔬 Intervention trials & evaluation
+**Cluster randomised trials**, controlled evaluations, and implementation studies ask a practical question: *does this system-level change actually improve patient outcomes?*
+:::
+:::
+
+::: {.interventions-section}
+::: {.section-title}
+## Interventions we study
+:::
+
+::: {.intervention-grid}
+::: {.intervention}
+**ATLS® training**  
+ADVANCE TRAUMA stepped-wedge cluster RCT — does Advanced Trauma Life Support improve outcomes vs. standard care?
+:::
+::: {.intervention}
+**Trauma Quality Improvement Programmes (TQIP)**  
+Continuous case review & audit — effects on mortality, process quality, and patient-reported outcomes.
+:::
+::: {.intervention}
+**Audit filters**  
+Data-driven triggers that flag cases where care may have fallen short — validated in Indian and Swedish registries.
+:::
+::: {.intervention}
+**Trauma centre organisation**  
+Evaluating impact of **dedicated trauma centres** and system reorganisation on mortality and care pathways.
+:::
 :::
 :::
 
 ::: {.flow-section}
-## From evidence to better outcomes
+## How we improve trauma systems
 
 ```{mermaid}
 %%| fig-width: 10
 flowchart LR
-  A[Injury & critical illness] --> B[Measure care quality]
-  B --> C[Identify gaps & OFIs]
-  C --> D[Test interventions]
-  D --> E[Improve patient outcomes]
+  A[Urban trauma patients] --> B[Registry & audit data]
+  B --> C[Identify OFIs & gaps]
+  C --> D[Test system intervention]
+  D --> E[Better outcomes]
   style A fill:#fee2e2,stroke:#b91c1c
+  style D fill:#dbeafe,stroke:#1d4ed8
   style E fill:#dcfce7,stroke:#15803d
 ```
 :::
 
 ::: {.section-title}
-## Key contributions
+## Key contributions · India focus
 :::
 
 ::: {.contrib-grid}
-::: {.contrib}
-#### Evidence in disasters
-Co-authored *Optimal Evidence in Difficult Settings* (PLOS Medicine) with **Evidence Aid** — arguing disaster health decisions should meet the same evidence standards as routine care.
+::: {.contrib .highlight}
+#### ADVANCE TRAUMA trial
+**Stepped-wedge cluster randomised trial** (Swedish Research Council, 2024–2028) testing ATLS training across an India–Sweden hospital network. Pilot feasibility, systematic review, and full protocol published.
+:::
+
+::: {.contrib .highlight}
+#### Trauma QI programme evaluation
+Studied whether **continuous trauma quality improvement** reduces mortality and improves **quality of life** among patients in urban India — one of the first rigorous evaluations of TQIP in a low- and middle-income setting.
 :::
 
 ::: {.contrib}
-#### Trauma prediction models
-Developed and validated **prognostic models** for early mortality in urban India; work on triage performance and external validation of international scores (CRASH, GCS).
+#### Indian trauma registry science
+Built evidence from **prospective multicentre cohorts** in Mumbai and beyond: early mortality prediction models, triage performance, GCS vs. other scores, and external validation of international prognostic tools (CRASH).
 :::
 
 ::: {.contrib}
-#### Quality improvement science
-Pioneered **audit filter** research and OFI prediction using registries and machine learning — linking process failures to preventable harm in Sweden and India.
+#### Audit filters & OFI prediction
+Developed methods to **predict opportunities for improvement** from registry data — including machine-learning approaches and validation of individual audit filters for adult trauma patients.
 :::
 
 ::: {.contrib}
-#### Global critical illness burden
-Co-led a **point-prevalence study** across Malawi, Sri Lanka & Sweden — quantifying hospital burden of critical illness in diverse settings.
+#### Trauma centre impact
+Documented mortality changes before and after establishing a **dedicated trauma centre** in a tertiary hospital in Eastern India — evidence for organisational restructuring.
 :::
 
 ::: {.contrib}
-#### EECC research priorities
-Led a **modified Delphi process** establishing the top ten global research priorities for Essential Emergency and Critical Care.
-:::
-
-::: {.contrib}
-#### Humanitarian & conflict settings
-Evaluated foreign field hospitals after the **2010 Haiti earthquake** and trauma care at MSF Kunduz — frameworks for organised acute care in crises.
+#### Training effectiveness research
+Long-running **Trauma Life Support Training Effectiveness Research** network comparing training programmes on **patient and provider outcomes** — bridging education and health systems research.
 :::
 :::
 
@@ -113,10 +139,11 @@ Evaluated foreign field hospitals after the **2010 Haiti earthquake** and trauma
 ## Flagship trial · ADVANCE TRAUMA
 
 ::: {.flagship-inner}
-**Stepped-wedge cluster randomised trial** (Swedish Research Council, 2024–2028)  
-Testing whether **Advanced Trauma Life Support® (ATLS)** training improves adult trauma patient outcomes compared with standard care — India & Sweden partnership network.
+**Does ATLS training save lives?**  
+A **stepped-wedge cluster randomised trial** across urban Indian public university hospitals, partnered with Swedish researchers and clinicians.
 
-*Pilot feasibility published · Systematic review & meta-analysis on trauma life support training · Protocol in Trials 2026*
+**Funded by:** Swedish Research Council (2024–2028) · Laerdal Foundation  
+**Evidence base:** Pilot cluster RCT (BMJ Open) · Systematic review & meta-analysis (Scandinavian Journal of Trauma) · Full protocol (*Trials*, 2026)
 :::
 :::
 
@@ -147,7 +174,7 @@ Anaesthesia & ICU physician — connects bedside practice to systems research
 
 ::: {.closing}
 ### One sentence summary
-> I combine **clinical epidemiology**, **health systems research**, and **global partnerships** to find out which trauma and critical care interventions actually save lives — then help health systems implement them.
+> I run **registry-based studies and trials in urban India** to find out which **trauma system interventions** — training, quality improvement, and organisational change — actually improve patient outcomes.
 :::
 
 ::: {.footer}
