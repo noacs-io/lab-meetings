@@ -1,0 +1,154 @@
+---
+title: "Agentic AI in Research — Paper List"
+subtitle: "Academic references on agents and tool-using workflows beyond chatbots"
+date: today
+format:
+  html:
+    toc: true
+    toc-depth: 2
+    theme: cosmo
+---
+
+## How this relates to the lab meeting
+
+The infographic homework is intentionally a **small, hands-on taste** of AI-assisted research workflow:
+
+| Chat-style use | Agentic / tool-using workflow |
+|----------------|------------------------------|
+| One prompt → one answer | Plan → retrieve → act → observe → revise |
+| You paste context manually | Agent reads files, runs code, searches literature |
+| Single turn or short thread | Multi-step pipeline with memory and checkpoints |
+| You do all integration | System orchestrates subtasks (or sub-agents) |
+
+Most people will make their infographic with something closer to the left column — and that is fine. The papers below describe systems moving right: **autonomous loops, tool use, multi-agent coordination, and human oversight**.
+
+---
+
+## Recommended paper for Friday's discussion
+
+**Primary pick:** Schmidgall et al. (2025) — *Agent Laboratory: Using LLM Agents as Research Assistants*  
+[ACL Anthology](https://aclanthology.org/2025.findings-emnlp.320/) · [DOI: 10.18653/v1/2025.findings-emnlp.320](https://doi.org/10.18653/v1/2025.findings-emnlp.320)
+
+**Why this one for the group:** It is end-to-end (literature → experiments → report) but explicitly **human-in-the-loop** at each stage — a realistic framing for researchers, not "replace the lab." Good bridge from "I made an infographic with AI" to "what would an agentic research assistant actually do?"
+
+**Discussion prompts:**
+
+- Where did human feedback matter most — and where would *you* want to stay in control?  
+- How does this differ from the workflow people used to make their infographics?  
+- Which stages could transfer to **your** field (epidemiology, trials, global health, etc.)?  
+- What would "verification" mean for outputs from such a system in health research?
+
+**Alternative if you want a critical lens:** Stelmok et al. — *Autonomous Research Agents: A Survey of AI Scientists and the Verification Gap* ([arXiv:2608.05179](https://arxiv.org/abs/2608.05179))
+
+---
+
+## 1 · Surveys & framing (start here)
+
+Good orientation for a mixed-discipline room — defines terms and maps the landscape.
+
+| Paper | What it covers | Link |
+|-------|----------------|------|
+| **Agentic AI for Scientific Discovery** — survey of progress, challenges, future directions | Literature review → hypothesis → experiment → analysis; multi-agent patterns; human–AI collaboration | [arXiv:2503.08979](https://arxiv.org/abs/2503.08979) |
+| **Autonomous Research Agents: A Survey of AI Scientists and the Verification Gap** | Codes 35 systems; argues code release ≠ verifiable science; "verification gap" as organising concern | [arXiv:2608.05179](https://arxiv.org/abs/2608.05179) |
+| **Scientific Discoveries by LLM Agents** (review) | Domain applications, multi-agent roles (scientist/critic/evaluator), end-to-end pipelines | [Open Science PDF](https://project-rachel.4open.science/Rachel.So.Scientific.Discoveries.LLM.Agents.pdf) |
+| **From Language Models to Agentic AI** | Taxonomy: autonomy, tool use, collaboration, safety; evaluation beyond static benchmarks | [Springer Cognitive Computation](https://link.springer.com/article/10.1007/s12559-026-10619-1) |
+| **Towards a Science of Scaling Agent Systems** (Google Research) | When multi-agent helps (+81% on parallelisable tasks) vs hurts (−39–70% on sequential reasoning) | [arXiv:2512.08296](https://arxiv.org/abs/2512.08296) · [Blog](https://research.google/blog/towards-a-science-of-scaling-agent-systems-when-and-why-agent-systems-work/) |
+
+---
+
+## 2 · End-to-end "AI scientist" systems
+
+Full pipelines: idea → code → experiment → paper. Useful for understanding ambition — and for sceptical discussion.
+
+| Paper | What makes it more than a chatbot | Link |
+|-------|-----------------------------------|------|
+| **The AI Scientist** (Lu et al., 2024) | Closed loop: generates ideas, runs experiments, writes papers, automated review; ~$15/paper | [arXiv:2408.06292](https://arxiv.org/abs/2408.06292) |
+| **The AI Scientist-v2** (Yamada et al., 2025) | Agentic **tree search**; experiment-manager agent; first fully AI-generated paper accepted at peer-reviewed workshop | [arXiv:2504.08066](https://arxiv.org/abs/2504.08066) |
+| **Towards end-to-end automation of AI research** (Nature, 2026) | Nature commentary on The AI Scientist; risks to peer review and literature noise | [Nature](https://doi.org/10.1038/s41586-026-10265-5) |
+| **Agent Laboratory** (Schmidgall et al., 2025) | Three stages with **human feedback**; literature review, experimentation, report; 84% cost reduction vs prior autonomous methods | [EMNLP Findings](https://aclanthology.org/2025.findings-emnlp.320/) |
+| **Robin** (2025) | Multi-agent lab-in-the-loop; literature agents (PaperQA-based) + data-analysis agent; validated novel therapeutic candidate | [arXiv:2505.13400](https://arxiv.org/abs/2505.13400) |
+
+---
+
+## 3 · Multi-agent systems with tools
+
+Specialised agents + external tools (APIs, databases, code, protein models). Often more plausible near-term than full autonomy.
+
+| Paper | Agent architecture | Link |
+|-------|-------------------|------|
+| **The Virtual Lab** (Swanson et al., *Nature* 2025) | LLM **PI** leads chemist/ML/critic agents; team + individual meetings; tools: ESM, AlphaFold, Rosetta; human high-level feedback | [Nature](https://doi.org/10.1038/s41586-025-09442-9) |
+| **SciAgents** (Ghafarollahi & Buehler, *Advanced Materials*) | Ontology knowledge graph + multi-agent graph reasoning; human-in-the-loop; Semantic Scholar novelty check | [DOI: 10.1002/adma.202413523](https://doi.org/10.1002/adma.202413523) |
+| **ResearchAgent** (Baek et al., NAACL 2025) | Academic graph retrieval + **ReviewingAgents** that iterate on problems/methods/experiments | [ACL Anthology](https://aclanthology.org/2025.naacl-long.342/) · [Code](https://github.com/JinheonBaek/ResearchAgent) |
+| **IRIS** (ACL Demo 2025) | Interactive ideation; MCTS exploration; segment-level human feedback; steerable, not fire-and-forget | [ACL Anthology](https://aclanthology.org/2025.acl-demo.57/) |
+
+---
+
+## 4 · Reliable / execution-grounded workflows
+
+Systems that emphasise **running code, checking citations, and validating claims** — closer to how working researchers actually use tools.
+
+| Paper | Key idea | Link |
+|-------|----------|------|
+| **AutoResearch** (2026) | 23-stage pipeline; sandboxed execution, citation verification, claim-support auditing, code repair loops | [arXiv:2607.02520](https://arxiv.org/abs/2607.02520) |
+| **AutoResearchClaw** (2026) | Multi-agent debate, self-healing executor, **7 human-in-the-loop modes**; targeted oversight beats full autonomy | [arXiv:2605.20025](https://arxiv.org/abs/2605.20025) |
+| **EviGraph** (2026) | Evidence graph (Problem → Gap → Hypothesis → Experiment → Claim) as **operational state**, not post-hoc log | [arXiv:2608.04738](https://arxiv.org/abs/2608.04738) |
+| **Hypothesis Evolution Protocol (HEP)** (2026) | Auditable hypothesis generate → test → revise cycle for materials-science agents | [arXiv:2607.09195](https://arxiv.org/html/2607.09195) |
+| **Claim-level auditability for deep research agents** (2026) | "Auditable Autonomous Research" standard: provenance coverage, soundness, contradiction transparency | [arXiv:2602.13855](https://arxiv.org/abs/2602.13855) |
+
+---
+
+## 5 · Chatbot vs agent — a working distinction
+
+For the meeting discussion, this table may help:
+
+| Capability | Typical chatbot | Agentic research tool |
+|------------|-----------------|----------------------|
+| **Memory** | Session thread | Persistent project state, run logs, checkpoints |
+| **Actions** | Text only | File I/O, code execution, API calls, literature search |
+| **Planning** | Reactive replies | Task decomposition, replanning after failure |
+| **Roles** | Single assistant | PI + specialist + critic agents (Virtual Lab, ResearchAgent) |
+| **Verification** | Fluent prose | Execution results, citation checks, evidence graphs |
+| **Human role** | Prompt engineer | Collaborator at approval gates (Agent Laboratory, IRIS, AutoResearchClaw) |
+
+**Examples participants may already know:** Cursor / Cloud Agents (repo + terminal + multi-step tasks), Claude Code, OpenAI Codex agent, GitHub Copilot agent mode — same family as the papers above, even if not peer-reviewed.
+
+---
+
+## 6 · Mapping papers to infographic workflows
+
+Useful prompts after everyone presents:
+
+1. **Which step of your infographic process was chat-like vs agent-like?** (drafting text vs rendering Quarto vs iterating on layout)  
+2. **If you re-did it with an agent**, what tools would it need access to? (CV, Google Scholar, GitHub, Overleaf, citation manager…)  
+3. **Where would you refuse to delegate?** (claims about impact, authorship, sensitive data, clinical conclusions)  
+4. **Could agentic literature search have found overlap** between two presenters' work before today?
+
+---
+
+## Short reading paths by interest
+
+| If you want… | Read first | Then |
+|--------------|------------|------|
+| **Practical lab discussion** | Agent Laboratory | IRIS or AutoResearch |
+| **Big-picture scepticism** | Verification Gap survey | Nature AI Scientist commentary |
+| **Multi-agent biology/medicine** | Virtual Lab (*Nature*) | Robin |
+| **When *not* to use agents** | Scaling Agent Systems | Claim-level auditability |
+| **Ideation only (not full automation)** | ResearchAgent | IRIS |
+
+---
+
+## BibTeX · primary discussion paper
+
+```bibtex
+@inproceedings{schmidgall-etal-2025-agent,
+  title     = {Agent Laboratory: Using {LLM} Agents as Research Assistants},
+  author    = {Schmidgall, Samuel and Su, Yusheng and Wang, Ze and
+               Sun, Ximeng and Wu, Jialian and Yu, Xiaodong and Liu, Jiang and
+               Moor, Michael and Liu, Zicheng and Barsoum, Emad},
+  booktitle = {Findings of the Association for Computational Linguistics: EMNLP 2025},
+  pages     = {5977--6043},
+  year      = {2025},
+  url       = {https://aclanthology.org/2025.findings-emnlp.320/},
+  doi       = {10.18653/v1/2025.findings-emnlp.320}
+}
+```

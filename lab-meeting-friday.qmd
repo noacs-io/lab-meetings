@@ -13,11 +13,12 @@ format:
 
 ## Purpose
 
-This meeting brings together a group of roughly ten people who **do not all know each other** and come from **different disciplines and cultures**. The goal is threefold:
+This meeting brings together a group of roughly ten people who **do not all know each other** and come from **different disciplines and cultures**. The goal is fourfold:
 
 1. **Introduce yourselves quickly but substantively** — through a one-page research infographic  
 2. **Spot overlap** — and sketch ideas for new collaborative projects  
-3. **Discuss one paper together** — as a shared intellectual anchor for the afternoon  
+3. **Bridge to agentic workflows** — use the infographic exercise as a springboard for discussing AI agents in research (beyond chatting with a bot)  
+4. **Discuss one paper together** — on agentic / tool-using research systems (see [`agentic-research-papers.qmd`](agentic-research-papers.qmd))  
 
 Everyone stays in **one room** for the full session. No breakouts or subgroups.
 
@@ -52,6 +53,20 @@ Use **whatever tool you prefer** — there is no right answer:
 
 **Deadline:** Share your infographic (PDF, PNG, link, or file) with the group **48 hours before** the meeting so people can skim ahead if they wish. Not required, but helpful.
 
+### Bridge to agentic workflows
+
+Making an infographic is a **mini research-communication workflow**. Most people will use something chat-like (prompt → draft → tweak). That is the entry point for the afternoon paper discussion:
+
+| What you probably did | What an *agentic* workflow adds |
+|-----------------------|--------------------------------|
+| Typed prompts to an AI | Agent **plans** steps and **uses tools** (files, search, code, rendering) |
+| Copied output into Canva/Quarto | Agent **runs** the pipeline and **revises** after errors |
+| You checked facts manually | System can **retrieve literature**, log provenance, ask for approval |
+
+During your 5-min talk, mention **which tool(s) you used** and **one step you wished had been automated** — this feeds directly into the paper discussion.
+
+**Pre-read (recommended):** Schmidgall et al. (2025) — *Agent Laboratory: Using LLM Agents as Research Assistants* ([EMNLP Findings](https://aclanthology.org/2025.findings-emnlp.320/)). Full paper list: [`agentic-research-papers.qmd`](agentic-research-papers.qmd).
+
 ---
 
 ## Recommended agenda · Three hours
@@ -63,7 +78,7 @@ Use **whatever tool you prefer** — there is no right answer:
 | 1:00 | 15 min | Break |
 | 1:15 | 40 min | **Finding overlap & collaborative projects** |
 | 1:55 | 10 min | Short break |
-| 2:05 | 45 min | **Paper discussion** |
+| 2:05 | 45 min | **Paper discussion · agentic research workflows** |
 | 2:50 | 10 min | Closing & follow-ups |
 
 ---
@@ -97,9 +112,11 @@ Each person:
 - Remote-friendly backup: if someone cannot attend, they send a 3-min recorded walkthrough and someone else shows the file  
 - Host goes **first or last** — first sets the tone; last avoids the awkward "host demo" opening  
 
-### Optional prompt for presenters
+### Optional prompts for presenters
 
 > "If you wanted to collaborate with someone in this room, what would you need them to know about your work?"
+
+> "Which tool did you use to make this — and was it more like **chatting** or running a **multi-step workflow**?"
 
 ---
 
@@ -142,28 +159,40 @@ Capture 3–5 sketches on the board. Group **dot-votes** (two dots each) on whic
 
 ---
 
-## Block 4 · Paper discussion (45 min)
+## Block 4 · Paper discussion · agentic research workflows (45 min)
 
-Discuss **one paper chosen in advance** — ideally connected to at least two people's work (link it when sending the infographic homework).
+Discuss **one paper on AI agents in research** — chosen to connect the infographic exercise to a broader question: *what changes when AI can plan, use tools, and run multi-step workflows instead of just answering prompts?*
 
-Your lab tradition often uses a **figure or paper review** (~15 min); this session is longer and goes deeper on a **full paper**.
+**Recommended paper:** Schmidgall et al. (2025) — *Agent Laboratory: Using LLM Agents as Research Assistants*  
+[PDF via ACL Anthology](https://aclanthology.org/2025.findings-emnlp.320/) · See also [`agentic-research-papers.qmd`](agentic-research-papers.qmd) for alternatives and a curated reading list.
 
 ### Suggested structure
 
 | Segment | Time | Focus |
 |---------|------|-------|
-| Warm-up go-round | 5 min | One sentence each: main takeaway from the paper |
-| What problem & why care? | 5 min | Full room |
-| Methods & data | 10 min | What did they do; what would we challenge? |
-| Results & figure walk-through | 10 min | Main figure(s) on screen; structured critique |
-| So what & limitations | 10 min | Generalisability, bias, what's missing |
-| Link to us | 5 min | "Does this connect to anything we heard in the infographics or overlap session?" |
+| Warm-up go-round | 5 min | One sentence each: main takeaway; **or** "chat vs agent" example from your infographic workflow |
+| What problem & why care? | 5 min | Why move beyond chatbots for research assistance? |
+| System architecture | 10 min | Stages, agents, tools, human feedback loops — draw on the board |
+| Results & evaluation | 10 min | What worked; human survey findings; cost claims |
+| Limitations & verification | 10 min | What could go wrong in *our* fields? (fabrication, bias, opaque reasoning) |
+| Link to us | 5 min | "Where could agentic workflows help our overlap projects — and where must humans stay in charge?" |
 
-### Paper selection tips
+### Discussion prompts (agentic angle)
 
-- Send the paper (PDF + optional plain-language summary) **with the meeting invite**  
-- Prefer a paper **authored by someone in the room or the host's group** if submitting soon — or a landmark paper in a shared field  
-- For a multicultural group: flag jargon on a shared glossary slide; invite "I didn't follow this part" as a valid contribution  
+- Compare **your infographic workflow** to Agent Laboratory's three stages (literature → experiment → report).  
+- The paper finds **human involvement improves quality** — where would you insert yourself in the loop?  
+- Agent Laboratory is ML-focused — **what would an epidemiology / global health / trials version** need differently?  
+- Contrast with fully autonomous systems (*AI Scientist*, *Robin*) — is human-in-the-loop a feature or a bug?  
+- See the **verification gap** survey ([arXiv:2608.05179](https://arxiv.org/abs/2608.05179)) if the group wants a sceptical counterpoint.
+
+### Alternative papers (if the group prefers)
+
+| Paper | Best for… |
+|-------|-----------|
+| **Virtual Lab** (Swanson et al., *Nature* 2025) | Multi-agent PI + specialists with real experimental validation |
+| **IRIS** (ACL Demo 2025) | Interactive, steerable ideation — less "replace the researcher" |
+| **Verification Gap survey** (2026) | Critical discussion of hype vs reproducibility |
+| **Scaling Agent Systems** (Google, 2025) | When multi-agent helps vs makes things worse |
 
 ---
 
@@ -197,7 +226,7 @@ Drop the second short break and run paper discussion in 40 min by shortening the
 
 ## Facilitation checklist
 
-- [ ] Send agenda, paper PDF, and link to `research-infographic.qmd` example **≥ 1 week** ahead  
+- [ ] Send agenda, **Agent Laboratory** PDF, and links to `research-infographic.qmd` + `agentic-research-papers.qmd` **≥ 1 week** ahead  
 - [ ] Remind people to create and share infographics **48 hours** before  
 - [ ] Test projector / HDMI; have a backup PDF folder of all infographics on a USB stick  
 - [ ] Arrange **circle or U-shape** seating  
@@ -225,8 +254,10 @@ If you run a similar meeting again, keep the infographic + overlap core and swap
 >  
 > **Before:** Create a one-page infographic of your research (any tool — AI, slides, Quarto, pen and paper). Share it 48 h ahead. See repo example: `research-infographic.qmd`.  
 >  
-> **Agenda:** 5-min infographic talks → map overlaps & sketch collaborative projects → discuss [PAPER TITLE].  
+> **Pre-read:** Schmidgall et al. (2025) *Agent Laboratory* — [link](https://aclanthology.org/2025.findings-emnlp.320/)  
 >  
-> **Bring:** Your infographic on a laptop or printed; read the paper if you can.
+> **Agenda:** 5-min infographic talks (mention your AI tool!) → map overlaps & sketch collaborative projects → discuss agentic workflows in research.  
+>  
+> **Bring:** Your infographic on a laptop or printed; skim the paper if you can.
 
 Good luck with Friday — the infographics should make introductions memorable, and the overlap session gives you something concrete to follow up on.
