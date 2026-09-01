@@ -147,7 +147,63 @@ Best fit if you care about **health research with humans staying in charge** —
 
 ---
 
-## 4 · Multi-agent systems with tools (general)
+## 4 · Epidemiology & public health · agent pipelines
+
+These are the closest analogues to Robin/Virtual Lab for **epidemiology** — most are very recent (2025–2026) and many are preprints. Few cover **observational cohort research** end-to-end yet; that gap is itself worth discussing.
+
+### Evidence synthesis & systematic reviews
+
+| Paper | Pipeline | Human-in-the-loop | Link |
+|-------|----------|-------------------|------|
+| **AgentSLR** (Padarha et al., 2026) | End-to-end SLR for **infectious disease epidemiology**: retrieval → screening → OCR → **schema-constrained extraction** → report; validated on 9 WHO priority pathogens (16k+ articles) | Explicit **human-in-the-loop validation**; authors argue **not yet reliable unsupervised** for policy | [arXiv:2603.22327](https://arxiv.org/abs/2603.22327) · [Code](https://github.com/oxrml/agentslr) |
+| **GREP-Agent** (*CESM*, 2025) | Agentic screening for **Global Repository of Epidemiological Parameters (grEPI)**; multi-LLM + **human feedback** to tune performance | Human-centric; measles SLR evaluation | [doi:10.1002/cesm.70042](https://doi.org/10.1002/cesm.70042) |
+| **otto-SR** (medRxiv 2025) | End-to-end SR automation (screening + extraction); reproduced 12 Cochrane reviews in 2 days | Supports fully automated or **human-in-the-loop** modes | [medRxiv](https://doi.org/10.1101/2025.06.13.25329541) |
+
+**Best meeting pick for epidemiology methods people:** **AgentSLR** — domain-specific, expert ground truth, honest about failure modes.
+
+### Outbreak surveillance & response planning
+
+| Paper | Pipeline | Human-in-the-loop | Link |
+|-------|----------|-------------------|------|
+| **ARIES** (2026) | Hierarchical multi-agent **surveillance**: manager dispatches sub-agents to query **WHO, CDC, PubMed**; logic verification for contradictory signals | User sees agent reasoning in final briefing | [arXiv:2601.01831](https://arxiv.org/abs/2601.01831) |
+| **EpiPlanAgent** (2025) | Multi-agent **emergency response plan** generation; RAG over structured response-action knowledge base; scenario simulation + verification | Evaluated with **public health professionals** (pre–post vs manual planning) | [arXiv:2512.10313](https://arxiv.org/abs/2512.10313) |
+
+### Epidemic modelling
+
+| Paper | Pipeline | Human-in-the-loop | Link |
+|-------|----------|-------------------|------|
+| **EpiAgent** (2026) | Agentic **compartmental model synthesis**: flow-graph IR → verify → compile → calibrate → refine; mimics expert modelling workflow | Multi-agent verification loop | [arXiv:2602.00299](https://arxiv.org/abs/2602.00299) |
+| **EpidemIQs** (*IEEE TAI*, 2026) | **Prompt-to-paper** for epidemic modelling: literature → network/mechanistic models → simulation → LaTeX manuscript; scientist + task-expert agents | **Copilot mode** for human cooperation throughout | [arXiv:2510.00024](https://arxiv.org/abs/2510.00024) · [doi:10.1109/TAI.2026.3666830](https://doi.org/10.1109/tai.2026.3666830) |
+
+### Real-world evidence & observational epidemiology
+
+| Paper | Pipeline | Human-in-the-loop | Link |
+|-------|----------|-------------------|------|
+| **EmulatRx** (*Nat Commun* 2026) | Trial design + **EHR phenotyping + statistical analysis** on MIMIC-IV / INSIGHT | **Expert RLHF** | [Nature Communications](https://doi.org/10.1038/s41467-026-74501-2) |
+| **FastOMOP** (2026) | Governed multi-agent **RWE on OMOP CDM**: phenotyping, study design, stats; rule-based safety layer separate from agent reasoning | Deterministic validation gates | [arXiv:2604.24572](https://arxiv.org/abs/2604.24572) |
+| **RWE-bench** (2026) | Benchmark: agents execute **peer-reviewed observational study protocols** on MIMIC-IV; automated cohort judge | Evaluation framework — best agent ~40% task success | [arXiv:2603.22767](https://arxiv.org/abs/2603.22767) |
+
+**Note:** RWE-bench and FastOMOP are the main papers for **registry/EHR cohort epidemiology** — still early; human validation remains essential.
+
+### Benchmarks (not pipelines, but useful for discussion)
+
+| Resource | What it tests | Link |
+|----------|---------------|------|
+| **EpiBench-1.0** | 21 agent tasks: WHO/ECDC/PAHO data retrieval, incidence/CFR, maps, reports, citation verification | [Zenodo](https://doi.org/10.5281/zenodo.20708746) · [GitHub](https://github.com/Deeplearn-PeD/Epibench) |
+
+### What's still missing?
+
+Most epidemiology agent papers focus on **infectious disease SLRs, surveillance, or epidemic modelling** — not yet on:
+
+- Prospective **cohort/registry** analysis (trauma registries, stepped-wedge trials, etc.)  
+- **Global health** multi-country comparative studies  
+- **Target trial emulation** workflows  
+
+EmulatRx + RWE-bench are the nearest for clinical epidemiology; AgentSLR for evidence synthesis in outbreak epi.
+
+---
+
+## 5 · Multi-agent systems with tools (general)
 
 Specialised agents + external tools (APIs, databases, code, protein models). Often more plausible near-term than full autonomy.
 
@@ -160,7 +216,7 @@ Specialised agents + external tools (APIs, databases, code, protein models). Oft
 
 ---
 
-## 5 · Reliable / execution-grounded workflows
+## 6 · Reliable / execution-grounded workflows
 
 Systems that emphasise **running code, checking citations, and validating claims** — closer to how working researchers actually use tools.
 
@@ -174,7 +230,7 @@ Systems that emphasise **running code, checking citations, and validating claims
 
 ---
 
-## 6 · Chatbot vs agent — a working distinction
+## 7 · Chatbot vs agent — a working distinction
 
 For the meeting discussion, this table may help:
 
@@ -191,7 +247,7 @@ For the meeting discussion, this table may help:
 
 ---
 
-## 7 · Mapping papers to infographic workflows
+## 8 · Mapping papers to infographic workflows
 
 Useful prompts after everyone presents:
 
@@ -206,7 +262,10 @@ Useful prompts after everyone presents:
 
 | If you want… | Read first | Then |
 |--------------|------------|------|
-| **Clinical / trial design** | EmulatRx (*Nat Commun*) | PaperQA2 + ClinicalAgent |
+| **Epidemiology SLR / evidence synthesis** | AgentSLR | GREP-Agent or otto-SR |
+| **Outbreak surveillance** | ARIES | EpiPlanAgent |
+| **Epidemic modelling** | EpiAgent | EpidemIQs (copilot mode) |
+| **Observational / RWE epidemiology** | EmulatRx + RWE-bench paper | FastOMOP |
 | **Biomedical collaboration model** | Virtual Lab (*Nature*) | Robin or OrchestRA |
 | **Literature agent (with trials)** | PaperQA2 | Robin (shows downstream use) |
 | **Preclinical discovery loop** | Robin | PaperQA2 |
