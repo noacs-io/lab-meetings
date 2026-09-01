@@ -24,21 +24,79 @@ Most people will make their infographic with something closer to the left column
 
 ---
 
-## Recommended paper for Friday's discussion
+## Recommended papers for Friday's discussion
 
-**Primary pick:** Schmidgall et al. (2025) — *Agent Laboratory: Using LLM Agents as Research Assistants*  
-[ACL Anthology](https://aclanthology.org/2025.findings-emnlp.320/) · [DOI: 10.18653/v1/2025.findings-emnlp.320](https://doi.org/10.18653/v1/2025.findings-emnlp.320)
+### Primary pick (clinical / trial-oriented)
 
-**Why this one for the group:** It is end-to-end (literature → experiments → report) but explicitly **human-in-the-loop** at each stage — a realistic framing for researchers, not "replace the lab." Good bridge from "I made an infographic with AI" to "what would an agentic research assistant actually do?"
+**EmulatRx** — *Empowering clinical trial design with agentic intelligence and real-world data* (*Nature Communications*, 2026)  
+[doi:10.1038/s41467-026-74501-2](https://doi.org/10.1038/s41467-026-74501-2)
 
-**Discussion prompts:**
+Multi-agent framework for **clinical trial design** using real-world EHR data. Agents build a knowledge graph from literature and existing trials, draft protocols, map phenotypes to cohorts, run statistical analyses, and **iteratively refine** the protocol — with **Reinforcement Learning from Human Feedback (RLHF)** from clinical experts. Case studies in **ICU (MIMIC-IV)** and chronic disease (INSIGHT Network). Uses LangGraph for auditable, reproducible agent handoffs (not a free-form chatbot).
 
-- Where did human feedback matter most — and where would *you* want to stay in control?  
-- How does this differ from the workflow people used to make their infographics?  
-- Which stages could transfer to **your** field (epidemiology, trials, global health, etc.)?  
-- What would "verification" mean for outputs from such a system in health research?
+**Why for this group:** Closest match to health-systems / epidemiology / trials research with explicit expert oversight.
 
-**Alternative if you want a critical lens:** Stelmok et al. — *Autonomous Research Agents: A Survey of AI Scientists and the Verification Gap* ([arXiv:2608.05179](https://arxiv.org/abs/2608.05179))
+### Strong alternative (biomedical, human-guided)
+
+**The Virtual Lab** (Swanson et al., *Nature* 2025) — [doi:10.1038/s41586-025-09442-9](https://doi.org/10.1038/s41586-025-09442-9)
+
+LLM **PI agent** runs team meetings with specialist agents (immunologist, ML scientist, critic); **human researcher provides high-level feedback** throughout; wet-lab validation of 92 designed SARS-CoV-2 nanobodies. Clear AI–human collaboration model, published in a top journal.
+
+### If you want the Robin paper specifically
+
+See the **Robin** section below — excellent for preclinical drug discovery, but **not clinical research** in the usual sense.
+
+**Discussion prompts (any of the above):**
+
+- Where must humans stay in the loop — and where is that loop currently too thin?  
+- How does agent workflow differ from how people made their infographics (chat vs tools vs multi-step)?  
+- What would **verification** mean for trial design, literature synthesis, or patient-facing outputs?  
+- Could any agent stage help your overlap/collaboration ideas from the infographic session?
+
+---
+
+## What is Robin?
+
+**Full citation:** Ghareeb et al. (2025) — *Robin: a multi-agent system for automating scientific discovery*  
+[arXiv:2505.13400](https://arxiv.org/abs/2505.13400) · From **FutureHouse** (San Francisco) and **University of Oxford** (Andrew D. White's group)
+
+Robin is **not** a clinical-trials or epidemiology system. It is a **preclinical therapeutics discovery** pipeline for drug repurposing, demonstrated on **dry age-related macular degeneration (dAMD)**.
+
+### Architecture
+
+| Agent | Role | Based on |
+|-------|------|----------|
+| **Crow** | Concise literature search | PaperQA2 |
+| **Falcon** | Deep literature evaluation reports | PaperQA2 |
+| **Finch** | Experimental data analysis (RNA-seq, flow cytometry) in Jupyter notebooks | FutureHouse analysis agent |
+| **Robin** (orchestrator) | Hypothesis generation, ranking, iteration | Coordinates the above |
+
+### Workflow (lab-in-the-loop)
+
+1. Human gives a **disease name**  
+2. Robin searches literature → proposes disease mechanisms → ranks **in vitro assays**  
+3. Robin proposes ~30 **drug candidates** → ranks them  
+4. **Human scientists** pick top candidates and **run wet-lab experiments**  
+5. Human uploads raw data → **Finch** analyses (often 10 parallel trajectories + consensus)  
+6. Robin interprets results → proposes follow-up experiments → **next cycle** until humans are satisfied  
+
+### What it found
+
+Identified **ripasudil** (a clinically used ROCK inhibitor for glaucoma) as a novel repurposing candidate for dAMD — validated in RPE phagocytosis assays and follow-up RNA-seq (ABCA1 upregulation).
+
+### How "human-in-the-loop" is it?
+
+**Substantial, but at the bench — not in the reasoning loop:**
+
+- Humans **execute all experiments**, choose which candidates to test, and can override Robin's protocols (the authors used pHrodo beads instead of photoreceptor outer segments)  
+- Humans **review ranked candidate lists** before testing  
+- The paper states hypotheses, plans, analyses, and main-text figures were **agent-produced**, with human confirmation of key results  
+
+It is **semi-autonomous** intellectual work + **human-operated** lab loop — not continuous expert steering during agent meetings (contrast **Virtual Lab** or **EmulatRx**).
+
+### Related reading (Robin builds on this)
+
+**PaperQA2** — Lála et al. (2024) *Language agents achieve superhuman synthesis of scientific knowledge*  
+[arXiv:2409.13740](https://arxiv.org/abs/2409.13740) — Tool-using literature agent; can query **clinicaltrials.gov**; human experts validate outputs. The substrate Crow/Falcon use.
 
 ---
 
@@ -70,7 +128,26 @@ Full pipelines: idea → code → experiment → paper. Useful for understanding
 
 ---
 
-## 3 · Multi-agent systems with tools
+## 3 · Biomedical & clinical research · human-in-the-loop
+
+Best fit if you care about **health research with humans staying in charge** — not fully autonomous "AI scientists."
+
+| Paper | Domain | Human role | Link |
+|-------|--------|------------|------|
+| **EmulatRx** (*Nat Commun* 2026) | Clinical trial design + RWE from EHRs | Expert RLHF; auditable agent graph; ICU & chronic-disease case studies | [Nature Communications](https://doi.org/10.1038/s41467-026-74501-2) |
+| **The Virtual Lab** (*Nature* 2025) | Nanobody / vaccine design | Human gives challenge + **high-level feedback**; agents run meetings; human lab validates | [Nature](https://doi.org/10.1038/s41586-025-09442-9) |
+| **PaperQA2** (2024) | Literature + clinical trials search | Human expert benchmarking & contradiction validation; agent uses retrieval tools | [arXiv:2409.13740](https://arxiv.org/abs/2409.13740) |
+| **Robin** (2025) | Preclinical drug repurposing | Humans run wet lab, select candidates, upload data | [arXiv:2505.13400](https://arxiv.org/abs/2505.13400) |
+| **OrchestRA** (2025) | Drug discovery (biology + chemistry + PBPK) | **User-guided** orchestrator; human steers therapeutic design | [arXiv:2512.21623](https://arxiv.org/abs/2512.21623) |
+| **BioResearcher** (*Sci China* 2024) | Biomedical research automation | Natural-language input; multi-agent protocol design & code; human researcher workflow | [doi:10.1007/s11432-024-4485-0](https://doi.org/10.1007/s11432-024-4485-0) |
+| **ClinicalAgent** (2024) | Clinical trial outcome prediction | Multi-agent (enrollment, safety, efficacy) + external tools; human configures agents | [arXiv:2404.14777](https://arxiv.org/abs/2404.14777) |
+| **LabOS** (2025) | Wet-lab + XR + robotics | Manager/Developer/Critic agents; **human executes** protocols with AI guidance in smart glasses | [arXiv:2510.14861](https://arxiv.org/abs/2510.14861) |
+
+**Conceptual (not a system paper):** JMIR AI (2026) — framework for **human oversight intensity** in clinical-trial recruitment AI ([link](https://ai.jmir.org/2026/1/e95899)).
+
+---
+
+## 4 · Multi-agent systems with tools (general)
 
 Specialised agents + external tools (APIs, databases, code, protein models). Often more plausible near-term than full autonomy.
 
@@ -83,7 +160,7 @@ Specialised agents + external tools (APIs, databases, code, protein models). Oft
 
 ---
 
-## 4 · Reliable / execution-grounded workflows
+## 5 · Reliable / execution-grounded workflows
 
 Systems that emphasise **running code, checking citations, and validating claims** — closer to how working researchers actually use tools.
 
@@ -97,7 +174,7 @@ Systems that emphasise **running code, checking citations, and validating claims
 
 ---
 
-## 5 · Chatbot vs agent — a working distinction
+## 6 · Chatbot vs agent — a working distinction
 
 For the meeting discussion, this table may help:
 
@@ -114,7 +191,7 @@ For the meeting discussion, this table may help:
 
 ---
 
-## 6 · Mapping papers to infographic workflows
+## 7 · Mapping papers to infographic workflows
 
 Useful prompts after everyone presents:
 
@@ -129,26 +206,39 @@ Useful prompts after everyone presents:
 
 | If you want… | Read first | Then |
 |--------------|------------|------|
-| **Practical lab discussion** | Agent Laboratory | IRIS or AutoResearch |
-| **Big-picture scepticism** | Verification Gap survey | Nature AI Scientist commentary |
-| **Multi-agent biology/medicine** | Virtual Lab (*Nature*) | Robin |
-| **When *not* to use agents** | Scaling Agent Systems | Claim-level auditability |
-| **Ideation only (not full automation)** | ResearchAgent | IRIS |
+| **Clinical / trial design** | EmulatRx (*Nat Commun*) | PaperQA2 + ClinicalAgent |
+| **Biomedical collaboration model** | Virtual Lab (*Nature*) | Robin or OrchestRA |
+| **Literature agent (with trials)** | PaperQA2 | Robin (shows downstream use) |
+| **Preclinical discovery loop** | Robin | PaperQA2 |
+| **Big-picture scepticism** | Verification Gap survey | Claim-level auditability |
+| **ML-focused lab discussion** | Agent Laboratory | IRIS |
 
 ---
 
-## BibTeX · primary discussion paper
+## BibTeX · recommended discussion papers
 
 ```bibtex
-@inproceedings{schmidgall-etal-2025-agent,
-  title     = {Agent Laboratory: Using {LLM} Agents as Research Assistants},
-  author    = {Schmidgall, Samuel and Su, Yusheng and Wang, Ze and
-               Sun, Ximeng and Wu, Jialian and Yu, Xiaodong and Liu, Jiang and
-               Moor, Michael and Liu, Zicheng and Barsoum, Emad},
-  booktitle = {Findings of the Association for Computational Linguistics: EMNLP 2025},
-  pages     = {5977--6043},
-  year      = {2025},
-  url       = {https://aclanthology.org/2025.findings-emnlp.320/},
-  doi       = {10.18653/v1/2025.findings-emnlp.320}
+@article{emulatrx2026,
+  title   = {Empowering clinical trial design with agentic intelligence and real-world data},
+  journal = {Nature Communications},
+  year    = {2026},
+  doi     = {10.1038/s41467-026-74501-2}
+}
+
+@article{swanson2025virtuallab,
+  title   = {The {V}irtual {L}ab of {AI} agents designs new {SARS-CoV-2} nanobodies},
+  author  = {Swanson, Kyle and Wu, Wesley and Bulaong, Nash L. and Pak, John E. and Zou, James},
+  journal = {Nature},
+  volume  = {646},
+  pages   = {716--723},
+  year    = {2025},
+  doi     = {10.1038/s41586-025-09442-9}
+}
+
+@article{ghareeb2025robin,
+  title   = {Robin: a multi-agent system for automating scientific discovery},
+  author  = {Ghareeb, Ali Essam and Chang, Benjamin and others},
+  journal = {arXiv preprint arXiv:2505.13400},
+  year    = {2025}
 }
 ```

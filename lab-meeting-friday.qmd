@@ -65,7 +65,7 @@ Making an infographic is a **mini research-communication workflow**. Most people
 
 During your 5-min talk, mention **which tool(s) you used** and **one step you wished had been automated** — this feeds directly into the paper discussion.
 
-**Pre-read (recommended):** Schmidgall et al. (2025) — *Agent Laboratory: Using LLM Agents as Research Assistants* ([EMNLP Findings](https://aclanthology.org/2025.findings-emnlp.320/)). Full paper list: [`agentic-research-papers.qmd`](agentic-research-papers.qmd).
+**Pre-read (recommended):** EmulatRx (*Nature Communications* 2026) or Virtual Lab (*Nature* 2025) — see [`agentic-research-papers.qmd`](agentic-research-papers.qmd) for Robin and the full list.
 
 ---
 
@@ -161,10 +161,15 @@ Capture 3–5 sketches on the board. Group **dot-votes** (two dots each) on whic
 
 ## Block 4 · Paper discussion · agentic research workflows (45 min)
 
-Discuss **one paper on AI agents in research** — chosen to connect the infographic exercise to a broader question: *what changes when AI can plan, use tools, and run multi-step workflows instead of just answering prompts?*
+Discuss **one paper on agentic AI in biomedical or clinical research** — connecting the infographic exercise to tool-using, human-supervised workflows.
 
-**Recommended paper:** Schmidgall et al. (2025) — *Agent Laboratory: Using LLM Agents as Research Assistants*  
-[PDF via ACL Anthology](https://aclanthology.org/2025.findings-emnlp.320/) · See also [`agentic-research-papers.qmd`](agentic-research-papers.qmd) for alternatives and a curated reading list.
+**Recommended papers (pick one):**
+
+- **EmulatRx** — clinical trial design + EHR real-world evidence + expert RLHF — [Nature Communications](https://doi.org/10.1038/s41467-026-74501-2) *(best fit for trials/epidemiology)*  
+- **Virtual Lab** — AI PI + specialist agents + human high-level feedback; nanobody design — [Nature](https://doi.org/10.1038/s41586-025-09442-9)  
+- **Robin** — preclinical drug repurposing, lab-in-the-loop — [arXiv:2505.13400](https://arxiv.org/abs/2505.13400) *(see explainer in paper list)*  
+
+Full list and Robin summary: [`agentic-research-papers.qmd`](agentic-research-papers.qmd).
 
 ### Suggested structure
 
@@ -179,20 +184,20 @@ Discuss **one paper on AI agents in research** — chosen to connect the infogra
 
 ### Discussion prompts (agentic angle)
 
-- Compare **your infographic workflow** to Agent Laboratory's three stages (literature → experiment → report).  
-- The paper finds **human involvement improves quality** — where would you insert yourself in the loop?  
-- Agent Laboratory is ML-focused — **what would an epidemiology / global health / trials version** need differently?  
-- Contrast with fully autonomous systems (*AI Scientist*, *Robin*) — is human-in-the-loop a feature or a bug?  
-- See the **verification gap** survey ([arXiv:2608.05179](https://arxiv.org/abs/2608.05179)) if the group wants a sceptical counterpoint.
+- Compare **your infographic workflow** to the paper's agent architecture — where were humans in the loop?  
+- For **EmulatRx / Virtual Lab**: where would you insert yourself? What would you never delegate?  
+- For **Robin**: is "humans run the lab, agents do the thinking" the right split for health research?  
+- Could **PaperQA-style literature agents** have surfaced overlap between presenters before today?  
+- Contrast with fully autonomous systems (*AI Scientist*) — is human-in-the-loop a feature or a limitation?
 
-### Alternative papers (if the group prefers)
+### Alternative papers
 
 | Paper | Best for… |
 |-------|-----------|
-| **Virtual Lab** (Swanson et al., *Nature* 2025) | Multi-agent PI + specialists with real experimental validation |
-| **IRIS** (ACL Demo 2025) | Interactive, steerable ideation — less "replace the researcher" |
-| **Verification Gap survey** (2026) | Critical discussion of hype vs reproducibility |
-| **Scaling Agent Systems** (Google, 2025) | When multi-agent helps vs makes things worse |
+| **PaperQA2** | Literature + clinical trials retrieval with tool use |
+| **OrchestRA** | User-guided drug discovery pipeline |
+| **Verification Gap survey** | Critical discussion of reproducibility |
+| **Agent Laboratory** | ML research assistant with stage-by-stage human feedback |
 
 ---
 
@@ -226,7 +231,7 @@ Drop the second short break and run paper discussion in 40 min by shortening the
 
 ## Facilitation checklist
 
-- [ ] Send agenda, **Agent Laboratory** PDF, and links to `research-infographic.qmd` + `agentic-research-papers.qmd` **≥ 1 week** ahead  
+- [ ] Send agenda, **EmulatRx or Virtual Lab** PDF, and links to `research-infographic.qmd` + `agentic-research-papers.qmd` **≥ 1 week** ahead  
 - [ ] Remind people to create and share infographics **48 hours** before  
 - [ ] Test projector / HDMI; have a backup PDF folder of all infographics on a USB stick  
 - [ ] Arrange **circle or U-shape** seating  
@@ -254,7 +259,7 @@ If you run a similar meeting again, keep the infographic + overlap core and swap
 >  
 > **Before:** Create a one-page infographic of your research (any tool — AI, slides, Quarto, pen and paper). Share it 48 h ahead. See repo example: `research-infographic.qmd`.  
 >  
-> **Pre-read:** Schmidgall et al. (2025) *Agent Laboratory* — [link](https://aclanthology.org/2025.findings-emnlp.320/)  
+> **Pre-read:** EmulatRx (*Nat Commun* 2026) or Virtual Lab (*Nature* 2025) — links in `agentic-research-papers.qmd`  
 >  
 > **Agenda:** 5-min infographic talks (mention your AI tool!) → map overlaps & sketch collaborative projects → discuss agentic workflows in research.  
 >  
