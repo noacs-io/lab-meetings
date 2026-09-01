@@ -1,0 +1,268 @@
+---
+title: "Lab Meeting — Friday Session"
+subtitle: "Three-hour in-person meeting · ~10 participants · one room"
+author: "Lab meeting host"
+date: today
+format:
+  html:
+    toc: true
+    toc-depth: 2
+    number-sections: true
+    theme: cosmo
+---
+
+## Purpose
+
+This meeting brings together a group of roughly ten people who **do not all know each other** and come from **different disciplines and cultures**. The goal is fourfold:
+
+1. **Introduce yourselves quickly but substantively** — through a one-page research infographic  
+2. **Spot overlap** — and sketch ideas for new collaborative projects  
+3. **Bridge to agentic workflows** — use the infographic exercise as a springboard for discussing AI agents in research (beyond chatting with a bot)  
+4. **Discuss one paper together** — on agentic / tool-using research systems (see [`agentic-research-papers.qmd`](agentic-research-papers.qmd))  
+
+Everyone stays in **one room** for the full session. No breakouts or subgroups.
+
+---
+
+## Before the meeting · Homework (~30–60 min)
+
+Each participant creates a **one-page infographic** summarising their main research field and contributions — the way you might explain your work to a clever colleague from another discipline.
+
+### What to include
+
+Aim for a single screen or printed page. Suggested sections (adapt freely):
+
+- **Name & one-line tagline** — what you study in plain language  
+- **2–3 pillars** — your core research themes  
+- **3–6 contributions** — papers, trials, methods, or projects you are proud of  
+- **One flagship piece of work** — the thing you would want a collaborator to know about  
+- **One sentence summary** — how you would describe your research at a dinner party  
+
+See [`research-infographic.qmd`](research-infographic.qmd) in this repo for a host example (render with `quarto render research-infographic.qmd`).
+
+### How to make it
+
+Use **whatever tool you prefer** — there is no right answer:
+
+| Tool type | Examples |
+|-----------|----------|
+| AI-assisted | ChatGPT, Claude, Gemini, Copilot — ask for a "one-page research infographic" and iterate |
+| Slide / doc | PowerPoint, Google Slides, Keynote, Canva, Figma |
+| Code | Quarto, LaTeX poster, HTML + CSS |
+| Hand-drawn | Sketch, photograph, or scan — perfectly fine |
+
+**Deadline:** Share your infographic (PDF, PNG, link, or file) with the group **48 hours before** the meeting so people can skim ahead if they wish. Not required, but helpful.
+
+### Bridge to agentic workflows
+
+Making an infographic is a **mini research-communication workflow**. Most people will use something chat-like (prompt → draft → tweak). That is the entry point for the afternoon paper discussion:
+
+| What you probably did | What an *agentic* workflow adds |
+|-----------------------|--------------------------------|
+| Typed prompts to an AI | Agent **plans** steps and **uses tools** (files, search, code, rendering) |
+| Copied output into Canva/Quarto | Agent **runs** the pipeline and **revises** after errors |
+| You checked facts manually | System can **retrieve literature**, log provenance, ask for approval |
+
+During your 5-min talk, mention **which tool(s) you used** and **one step you wished had been automated** — this feeds directly into the paper discussion.
+
+**Pre-read (recommended):** EmulatRx (*Nature Communications* 2026) or Virtual Lab (*Nature* 2025) — see [`agentic-research-papers.qmd`](agentic-research-papers.qmd) for Robin and the full list.
+
+---
+
+## Recommended agenda · Three hours
+
+| Time | Duration | Block |
+|------|----------|-------|
+| 0:00 | 10 min | Welcome & how the meeting works |
+| 0:10 | 50 min | **Infographic presentations** |
+| 1:00 | 15 min | Break |
+| 1:15 | 40 min | **Finding overlap & collaborative projects** |
+| 1:55 | 10 min | Short break |
+| 2:05 | 45 min | **Paper discussion · agentic research workflows** |
+| 2:50 | 10 min | Closing & follow-ups |
+
+---
+
+## Block 1 · Welcome (10 min)
+
+Host covers:
+
+- **Speaking order** — alphabetical, random draw, or volunteer queue; rotate who goes first at future meetings  
+- **Timer norms** — 4 min present + 1 min question, or strict 5 min total; facilitator keeps time visibly  
+- **Pass option** — OK to keep the question short or skip if time is tight  
+- **Paper** — remind everyone which paper will be discussed (sent with the agenda)  
+- **Output today** — we leave with at least **1–3 collaboration ideas** written on the board, not just good vibes  
+
+---
+
+## Block 2 · Infographic presentations (50 min)
+
+**Format:** 10 people × **5 minutes** each, full room.
+
+Each person:
+
+1. Shows their infographic on screen (or holds up a print)  
+2. Walks through it in **4 minutes** — hit tagline, pillars, and one flagship contribution  
+3. Takes **one question** from the room (or two quick ones if ahead of schedule)  
+
+### Facilitation tips
+
+- Use a **visible countdown timer**; cut gently at 4:00 for questions  
+- Ask presenters **not to read every bullet** — the infographic is the handout; the talk adds story and motivation  
+- Remote-friendly backup: if someone cannot attend, they send a 3-min recorded walkthrough and someone else shows the file  
+- Host goes **first or last** — first sets the tone; last avoids the awkward "host demo" opening  
+
+### Optional prompts for presenters
+
+> "If you wanted to collaborate with someone in this room, what would you need them to know about your work?"
+
+> "Which tool did you use to make this — and was it more like **chatting** or running a **multi-step workflow**?"
+
+---
+
+## Block 3 · Finding overlap & collaborative projects (40 min)
+
+After everyone has presented, the full room maps **where interests connect** and turns overlap into **concrete project seeds**.
+
+### Step 1 · Theme harvest (10 min)
+
+Facilitator stands at the whiteboard and asks the room aloud:
+
+- "What **themes** came up more than once?" (methods, settings, populations, interventions…)  
+- "What **surprised** you — where did two people seem to be working on adjacent problems without knowing it?"  
+
+Write themes as short phrases; no long debate yet.
+
+### Step 2 · Overlap matrix (15 min)
+
+Draw a simple grid on the board (or use sticky notes on a wall):
+
+|  | Person A | Person B | Person C | … |
+|--|----------|----------|----------|---|
+| **Shared methods** | | | | |
+| **Shared settings / data** | | | | |
+| **Complementary skills** | | | | |
+
+Go around: each person names **one person** whose work intersects with theirs and **one sentence** on how. Facilitator fills in the grid. Duplicates are good — they signal strong overlap.
+
+### Step 3 · Project pitches (15 min)
+
+Open the floor: anyone can propose a **collaboration sketch** in 2 minutes:
+
+- **Working title** of a possible joint project  
+- **Who** might be involved (no need for full commitment today)  
+- **One concrete next step** (e.g. "30-min coffee", "share a dataset codebook", "co-write a methods paragraph")  
+
+Capture 3–5 sketches on the board. Group **dot-votes** (two dots each) on which ideas to pursue — not binding, but clarifies energy in the room.
+
+**Why this works for a new group:** The infographics do the heavy lifting of self-introduction; this block converts introductions into **actionable collaboration**, which is harder to achieve with generic icebreakers.
+
+---
+
+## Block 4 · Paper discussion · agentic research workflows (45 min)
+
+Discuss **one paper on agentic AI in biomedical or clinical research** — connecting the infographic exercise to tool-using, human-supervised workflows.
+
+**Recommended papers (pick one):**
+
+- **EmulatRx** — clinical trial design + EHR real-world evidence + expert RLHF — [Nature Communications](https://doi.org/10.1038/s41467-026-74501-2) *(best fit for trials/epidemiology)*  
+- **Virtual Lab** — AI PI + specialist agents + human high-level feedback; nanobody design — [Nature](https://doi.org/10.1038/s41586-025-09442-9)  
+- **Robin** — preclinical drug repurposing, lab-in-the-loop — [arXiv:2505.13400](https://arxiv.org/abs/2505.13400) *(see explainer in paper list)*  
+
+Full list and Robin summary: [`agentic-research-papers.qmd`](agentic-research-papers.qmd).
+
+### Suggested structure
+
+| Segment | Time | Focus |
+|---------|------|-------|
+| Warm-up go-round | 5 min | One sentence each: main takeaway; **or** "chat vs agent" example from your infographic workflow |
+| What problem & why care? | 5 min | Why move beyond chatbots for research assistance? |
+| System architecture | 10 min | Stages, agents, tools, human feedback loops — draw on the board |
+| Results & evaluation | 10 min | What worked; human survey findings; cost claims |
+| Limitations & verification | 10 min | What could go wrong in *our* fields? (fabrication, bias, opaque reasoning) |
+| Link to us | 5 min | "Where could agentic workflows help our overlap projects — and where must humans stay in charge?" |
+
+### Discussion prompts (agentic angle)
+
+- Compare **your infographic workflow** to the paper's agent architecture — where were humans in the loop?  
+- For **EmulatRx / Virtual Lab**: where would you insert yourself? What would you never delegate?  
+- For **Robin**: is "humans run the lab, agents do the thinking" the right split for health research?  
+- Could **PaperQA-style literature agents** have surfaced overlap between presenters before today?  
+- Contrast with fully autonomous systems (*AI Scientist*) — is human-in-the-loop a feature or a limitation?
+
+### Alternative papers
+
+| Paper | Best for… |
+|-------|-----------|
+| **PaperQA2** | Literature + clinical trials retrieval with tool use |
+| **OrchestRA** | User-guided drug discovery pipeline |
+| **Verification Gap survey** | Critical discussion of reproducibility |
+| **Agent Laboratory** | ML research assistant with stage-by-stage human feedback |
+
+---
+
+## Block 5 · Closing (10 min)
+
+- Read back the **top 2–3 collaboration sketches** from the overlap session  
+- Assign **one volunteer** to send a follow-up email with a photo of the board + links to infographics  
+- Confirm **next meeting host** and date  
+- One-word checkout, going around the room  
+
+---
+
+## Timing variants
+
+Adjust if your group is smaller or you want more paper time.
+
+### Nine participants (45 min presentations)
+
+| Block | Duration |
+|-------|----------|
+| Infographic presentations | 9 × 5 min = 45 min |
+| Overlap session | 45 min (more time for project pitches) |
+| Paper discussion | 50 min |
+| Other blocks | unchanged |
+
+### Strict schedule, no optional fluff
+
+Drop the second short break and run paper discussion in 40 min by shortening the warm-up and "link to us" segments.
+
+---
+
+## Facilitation checklist
+
+- [ ] Send agenda, **EmulatRx or Virtual Lab** PDF, and links to `research-infographic.qmd` + `agentic-research-papers.qmd` **≥ 1 week** ahead  
+- [ ] Remind people to create and share infographics **48 hours** before  
+- [ ] Test projector / HDMI; have a backup PDF folder of all infographics on a USB stick  
+- [ ] Arrange **circle or U-shape** seating  
+- [ ] Prepare whiteboard markers and sticky dots for voting  
+- [ ] Designate a **timekeeper** (can be someone other than the host)  
+- [ ] Rotate speaking order so the same people do not always present first  
+
+---
+
+## Alternative formats (same spirit)
+
+If you run a similar meeting again, keep the infographic + overlap core and swap the anchor session:
+
+| Variant | Replace paper block with… |
+|---------|---------------------------|
+| **Figure focus** | Deep dive on the **main figure** of one person's near-submission paper (25 min) + link to infographics (20 min) |
+| **Methods swap** | Two volunteers compare **how** they would answer a shared research question differently (45 min) |
+| **Grant season** | After overlap session, 30 min pitch practice for one shared funding call + 15 min group feedback |
+
+---
+
+## One-page summary for the invite email
+
+> **Friday lab meeting · 3 hours · one room**  
+>  
+> **Before:** Create a one-page infographic of your research (any tool — AI, slides, Quarto, pen and paper). Share it 48 h ahead. See repo example: `research-infographic.qmd`.  
+>  
+> **Pre-read:** EmulatRx (*Nat Commun* 2026) or Virtual Lab (*Nature* 2025) — links in `agentic-research-papers.qmd`  
+>  
+> **Agenda:** 5-min infographic talks (mention your AI tool!) → map overlaps & sketch collaborative projects → discuss agentic workflows in research.  
+>  
+> **Bring:** Your infographic on a laptop or printed; skim the paper if you can.
+
+Good luck with Friday — the infographics should make introductions memorable, and the overlap session gives you something concrete to follow up on.

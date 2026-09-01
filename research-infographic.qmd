@@ -1,0 +1,184 @@
+---
+title: ""
+format:
+  html:
+    page-layout: full
+    embed-resources: true
+    toc: false
+    theme: cosmo
+    css: research-infographic.css
+---
+
+::: {.infographic}
+
+::: {.hero}
+# Martin Gerdin Wärnberg {.hero-name}
+## Testing interventions to improve trauma systems in urban India {.hero-tagline}
+
+::: {.hero-meta}
+**Associate Professor of Clinical Epidemiology** · Karolinska Institutet  
+**Specialist Physician** · Anaesthesia & Intensive Care · Karolinska University Hospital  
+**Team lead** · [No Accidents: Improving Trauma Systems](https://github.com/noacs-io)
+:::
+:::
+
+::: {.stat-row}
+::: {.stat}
+### 15+ years
+Sweden–India research partnership in **urban trauma centres**
+:::
+::: {.stat}
+### Multicentre network
+Prospective registries & trials across **public university hospitals**
+:::
+::: {.stat}
+### System interventions
+**ATLS training · trauma QI programmes · audit filters · dedicated trauma centres**
+:::
+:::
+
+::: {.section-title}
+## Core research field
+:::
+
+::: {.field-grid}
+::: {.field-card .primary}
+### 🏥 Trauma systems in urban India
+Most injury deaths are preventable — but only if **hospitals, processes, and training** work as a system. I study how to build, measure, and improve trauma care in busy public hospitals.
+:::
+
+::: {.field-card}
+### 📊 Registry-based epidemiology
+Large **prospective trauma registries** power prediction models, triage evaluation, audit filters, and identification of **opportunities for improvement (OFI)** — turning data into system change.
+:::
+
+::: {.field-card}
+### 🔬 Intervention trials & evaluation
+**Cluster randomised trials**, controlled evaluations, and implementation studies ask a practical question: *does this system-level change actually improve patient outcomes?*
+:::
+:::
+
+::: {.interventions-section}
+::: {.section-title}
+## Interventions we study
+:::
+
+::: {.intervention-grid}
+::: {.intervention}
+**ATLS® training**  
+ADVANCE TRAUMA stepped-wedge cluster RCT — does Advanced Trauma Life Support improve outcomes vs. standard care?
+:::
+::: {.intervention}
+**Trauma Quality Improvement Programmes (TQIP)**  
+Continuous case review & audit — effects on mortality, process quality, and patient-reported outcomes.
+:::
+::: {.intervention}
+**Audit filters**  
+Data-driven triggers that flag cases where care may have fallen short — validated in Indian and Swedish registries.
+:::
+::: {.intervention}
+**Trauma centre organisation**  
+Evaluating impact of **dedicated trauma centres** and system reorganisation on mortality and care pathways.
+:::
+:::
+:::
+
+::: {.flow-section}
+## How we improve trauma systems
+
+```{mermaid}
+%%| fig-width: 10
+flowchart LR
+  A[Urban trauma patients] --> B[Registry & audit data]
+  B --> C[Identify OFIs & gaps]
+  C --> D[Test system intervention]
+  D --> E[Better outcomes]
+  style A fill:#fee2e2,stroke:#b91c1c
+  style D fill:#dbeafe,stroke:#1d4ed8
+  style E fill:#dcfce7,stroke:#15803d
+```
+:::
+
+::: {.section-title}
+## Key contributions · India focus
+:::
+
+::: {.contrib-grid}
+::: {.contrib .highlight}
+#### ADVANCE TRAUMA trial
+**Stepped-wedge cluster randomised trial** (Swedish Research Council, 2024–2028) testing ATLS training across an India–Sweden hospital network. Pilot feasibility, systematic review, and full protocol published.
+:::
+
+::: {.contrib .highlight}
+#### Trauma QI programme evaluation
+Studied whether **continuous trauma quality improvement** reduces mortality and improves **quality of life** among patients in urban India — one of the first rigorous evaluations of TQIP in a low- and middle-income setting.
+:::
+
+::: {.contrib}
+#### Indian trauma registry science
+Built evidence from **prospective multicentre cohorts** in Mumbai and beyond: early mortality prediction models, triage performance, GCS vs. other scores, and external validation of international prognostic tools (CRASH).
+:::
+
+::: {.contrib}
+#### Audit filters & OFI prediction
+Developed methods to **predict opportunities for improvement** from registry data — including machine-learning approaches and validation of individual audit filters for adult trauma patients.
+:::
+
+::: {.contrib}
+#### Trauma centre impact
+Documented mortality changes before and after establishing a **dedicated trauma centre** in a tertiary hospital in Eastern India — evidence for organisational restructuring.
+:::
+
+::: {.contrib}
+#### Training effectiveness research
+Long-running **Trauma Life Support Training Effectiveness Research** network comparing training programmes on **patient and provider outcomes** — bridging education and health systems research.
+:::
+:::
+
+::: {.flagship}
+## Flagship trial · ADVANCE TRAUMA
+
+::: {.flagship-inner}
+**Does ATLS training save lives?**  
+A **stepped-wedge cluster randomised trial** across urban Indian public university hospitals, partnered with Swedish researchers and clinicians.
+
+**Funded by:** Swedish Research Council (2024–2028) · Laerdal Foundation  
+**Evidence base:** Pilot cluster RCT (BMJ Open) · Systematic review & meta-analysis (Scandinavian Journal of Trauma) · Full protocol (*Trials*, 2026)
+:::
+:::
+
+::: {.roles-section}
+::: {.section-title}
+## Leadership & education
+:::
+
+::: {.roles-grid}
+::: {.role}
+**Research team lead**  
+No Accidents: Improving Trauma Systems
+:::
+::: {.role}
+**Programme Director**  
+Master's Programme in Global Health, KI
+:::
+::: {.role}
+**Course coordinator**  
+Degree Project in Global Health
+:::
+::: {.role}
+**Clinical bridge**  
+Anaesthesia & ICU physician — connects bedside practice to systems research
+:::
+:::
+:::
+
+::: {.closing}
+### One sentence summary
+> I run **registry-based studies and trials in urban India** to find out which **trauma system interventions** — training, quality improvement, and organisational change — actually improve patient outcomes.
+:::
+
+::: {.footer}
+Karolinska Institutet · Department of Global Public Health · [ki.se/en/people/martin-gerdin](https://ki.se/en/people/martin-gerdin)
+:::
+
+:::
